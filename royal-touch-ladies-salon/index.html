@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Touch Ladies Salon — Muwaileh, Sharjah | Sample Design</title>
+<meta name="description" content="Sample website design for Royal Touch ladies salon in Muwaileh, Sharjah. Rated 4.8 stars from 105 Google reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#10182e;--navy2:#18233f;--charcoal:#1c1c22;--gold:#c9a45c;--champagne:#e8d5ae;--cream:#faf6ec;--ink:#23263a;--muted:#6b6f82}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Montserrat',sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+img{max-width:100%;display:block}
+a{text-decoration:none}
+.banner{background:linear-gradient(90deg,#8a6d2f,var(--gold),#8a6d2f);color:#141414;text-align:center;font-weight:700;letter-spacing:.18em;font-size:.72rem;padding:.55rem 1rem;text-transform:uppercase}
+header{position:sticky;top:0;z-index:50;background:rgba(16,24,46,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,164,92,.45)}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.9rem 1.2rem;gap:1rem}
+.logo{color:#fff;font-family:'Cormorant Garamond',serif;font-size:1.65rem;font-weight:700;letter-spacing:.04em}
+.logo span{color:var(--gold)}
+.logo small{display:block;font-family:'Montserrat',sans-serif;font-size:.58rem;letter-spacing:.34em;color:var(--champagne);text-transform:uppercase}
+.navlinks{display:flex;gap:1.6rem}
+.navlinks a{color:#e9e4d6;font-size:.82rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.navlinks a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:.85rem 1.7rem;border-radius:999px;font-weight:700;font-size:.9rem;transition:.25s}
+.btn-gold{background:linear-gradient(135deg,#e3c37c,var(--gold));color:#17130a;box-shadow:0 10px 26px rgba(201,164,92,.35)}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-outline{border:1.5px solid var(--champagne);color:#fff}
+.btn-outline:hover{background:rgba(232,213,174,.14)}
+.btn-navy{background:var(--navy);color:#fff}
+.hero{background:radial-gradient(900px 500px at 85% -10%,rgba(201,164,92,.35),transparent 60%),linear-gradient(150deg,var(--navy) 0%,var(--navy2) 55%,#0b1122 100%);color:#fff;overflow:hidden}
+.hero-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:4.5rem 1.2rem 5rem}
+.eyebrow{color:var(--gold);letter-spacing:.34em;font-size:.72rem;font-weight:700;text-transform:uppercase;margin-bottom:1.1rem}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,5.4vw,4.3rem);line-height:1.08;font-weight:600}
+h1 em{color:var(--champagne);font-style:italic}
+.hero p{color:#d8dbe8;margin:1.4rem 0 2rem;max-width:34rem;font-size:1.02rem}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
+.rating{display:inline-flex;align-items:center;gap:.6rem;margin-top:2rem;background:rgba(255,255,255,.07);border:1px solid rgba(201,164,92,.5);border-radius:999px;padding:.55rem 1.2rem;font-size:.88rem}
+.rating b{color:var(--champagne)}
+.stars{color:var(--gold);letter-spacing:.15em}
+.hero-photo{position:relative}
+.hero-photo img{border-radius:220px 220px 22px 22px;height:560px;width:100%;object-fit:cover;border:3px solid rgba(201,164,92,.65);box-shadow:0 34px 70px rgba(0,0,0,.5)}
+.float-card{position:absolute;left:-2.2rem;bottom:2.4rem;background:#fff;color:var(--ink);border-radius:16px;padding:1rem 1.3rem;box-shadow:0 22px 44px rgba(0,0,0,.35);border-top:4px solid var(--gold)}
+.float-card .big{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:var(--navy);line-height:1}
+.float-card small{color:var(--muted);font-weight:600;letter-spacing:.06em}
+section{padding:5rem 1.2rem}
+.wrap{max-width:1180px;margin:auto}
+.sec-head{text-align:center;max-width:42rem;margin:0 auto 3rem}
+.sec-head .eyebrow{color:#a07f3a}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);color:var(--navy);line-height:1.15;font-weight:600}
+.sec-head p{color:var(--muted);margin-top:.9rem}
+.divider{width:74px;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:1.2rem auto 0;border-radius:3px}
+.services{background:linear-gradient(180deg,#fff,var(--cream))}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 16px 38px rgba(16,24,46,.10);border:1px solid #efe6d2;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(16,24,46,.16)}
+.card img{height:215px;width:100%;object-fit:cover}
+.card-body{padding:1.5rem 1.6rem 1.8rem}
+.card h3{font-family:'Cormorant Garamond',serif;font-size:1.55rem;color:var(--navy);margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.93rem}
+.note{text-align:center;color:var(--muted);font-size:.86rem;margin-top:2.2rem;font-style:italic}
+.about{background:var(--navy);color:#e7e9f2;position:relative;overflow:hidden}
+.about:before{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 8% 0%,rgba(201,164,92,.28),transparent 60%)}
+.about .wrap{position:relative;display:grid;grid-template-columns:.95fr 1.05fr;gap:3.2rem;align-items:center}
+.about img{border-radius:22px;height:480px;width:100%;object-fit:cover;border:3px solid rgba(201,164,92,.55)}
+.about h2{color:#fff}
+.about .eyebrow{margin-bottom:.8rem}
+.about p{color:#c9cede;margin:1.1rem 0}
+.checks{list-style:none;margin:1.4rem 0 2rem;display:grid;gap:.7rem}
+.checks li{padding-left:2rem;position:relative;font-weight:600;color:#f0ead8}
+.checks li:before{content:"◆";position:absolute;left:.2rem;color:var(--gold);font-size:.8rem;top:.25rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:-2.6rem;position:relative;z-index:2}
+.stat{background:#fff;border-radius:18px;text-align:center;padding:1.6rem 1rem;box-shadow:0 18px 40px rgba(16,24,46,.14);border-bottom:4px solid var(--gold)}
+.stat .num{font-family:'Cormorant Garamond',serif;font-size:2.3rem;font-weight:700;color:var(--navy);line-height:1}
+.stat small{color:var(--muted);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.68rem}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.gallery-grid img{height:270px;width:100%;object-fit:cover;border-radius:16px;transition:.3s}
+.gallery-grid img:hover{transform:scale(1.03)}
+.grow{background:linear-gradient(150deg,var(--charcoal),var(--navy2));color:#fff}
+.grow h2{color:#fff}
+.grow .sec-head p{color:#c9cede}
+.grow .card{background:rgba(255,255,255,.06);border:1px solid rgba(201,164,92,.4);box-shadow:none}
+.grow .card-body{padding:2rem 1.7rem}
+.grow .card h3{color:var(--champagne)}
+.grow .card p{color:#c9cede}
+.grow .icon{font-size:1.9rem;color:var(--gold);margin-bottom:.8rem}
+.booking{text-align:center;background:radial-gradient(700px 340px at 50% -10%,rgba(201,164,92,.30),transparent 65%),var(--cream)}
+.booking .phone{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,5vw,3.4rem);font-weight:700;color:var(--navy);margin:1rem 0 1.8rem}
+.booking p{color:var(--muted);max-width:36rem;margin:.8rem auto 0}
+footer{background:#0b1122;color:#aab0c4;text-align:center;padding:2.6rem 1.2rem;font-size:.88rem}
+footer .logo{margin-bottom:.7rem}
+footer a{color:var(--champagne)}
+.mobile-bar{display:none}
+@media(max-width:900px){
+.navlinks{display:none}
+.hero-inner,.about .wrap{grid-template-columns:1fr}
+.hero-photo img{height:420px}
+.float-card{left:1rem}
+.grid{grid-template-columns:1fr 1fr}
+.gallery-grid{grid-template-columns:1fr 1fr}
+.stats{grid-template-columns:1fr 1fr}
+.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--navy);border-top:2px solid var(--gold)}
+.mobile-bar a{flex:1;text-align:center;padding:1rem;color:#fff;font-weight:700}
+.mobile-bar a:first-child{background:linear-gradient(135deg,#e3c37c,var(--gold));color:#17130a}
+body{padding-bottom:56px}
+}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.gallery-grid img{height:200px}}
+</style>
+</head>
+<body>
+<div class="banner">Sample Design — Preview Only</div>
+<header>
+  <div class="nav">
+    <div class="logo">Royal <span>Touch</span><small>Ladies Salon · Sharjah</small></div>
+    <nav class="navlinks">
+      <a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#book">Book</a>
+    </nav>
+    <a class="btn btn-gold" href="tel:+971543419404">Call to Book</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Muwaileh · Sharjah</div>
+      <h1>Beauty fit for royalty, <em>made for ladies</em></h1>
+      <p>Royal Touch ladies salon is a women-owned salon in Muwaileh, Sharjah, loved by local ladies for a calm, elegant experience. See the services, enjoy the gallery, and book your visit in one tap.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="tel:+971543419404">Call +971 54 341 9404</a>
+        <a class="btn btn-outline" href="https://www.instagram.com/royaltouch_ladies_salon/" target="_blank" rel="noopener">See us on Instagram</a>
+      </div>
+      <div class="rating"><span class="stars">★★★★★</span><span><b>4.8 on Google</b> · 105 reviews</span></div>
+    </div>
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1523263685509-57c1d050d19b?q=80&w=1200&auto=format&fit=crop" alt="Elegant bridal beauty look">
+      <div class="float-card"><div class="big">4.8 ★</div><small>105 GOOGLE REVIEWS</small></div>
+    </div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><div class="num">4.8★</div><small>Google Rating</small></div>
+      <div class="stat"><div class="num">105</div><small>Google Reviews</small></div>
+      <div class="stat"><div class="num">Ladies</div><small>Women-Owned Salon</small></div>
+      <div class="stat"><div class="num">1-Tap</div><small>Call to Book</small></div>
+    </div>
+    <div style="height:4rem"></div>
+    <div class="sec-head">
+      <div class="eyebrow">Our Services</div>
+      <h2>Everything you need to feel radiant</h2>
+      <div class="divider"></div>
+      <p>From everyday hair care to special-occasion glamour, explore the kind of services ladies look for in Muwaileh.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?q=80&w=900&auto=format&fit=crop" alt="Beautiful styled hair"><div class="card-body"><h3>Hair Care &amp; Styling</h3><p>Cuts, blow-dries and styling that leave your hair smooth, shiny and full of life.</p></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?q=80&w=900&auto=format&fit=crop" alt="Elegant manicured nails"><div class="card-body"><h3>Nails &amp; Manicure</h3><p>Neat, polished nails in colours and finishes that suit every mood and occasion.</p></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=900&auto=format&fit=crop" alt="Makeup products flat lay"><div class="card-body"><h3>Makeup &amp; Occasion Looks</h3><p>Soft glam to full celebration makeup, applied with care for your special day.</p></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=900&auto=format&fit=crop" alt="Relaxing spa treatment"><div class="card-body"><h3>Facials &amp; Skin Care</h3><p>Gentle facials and skin care that refresh your glow and help you unwind.</p></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?q=80&w=900&auto=format&fit=crop" alt="Hot stone relaxation treatment"><div class="card-body"><h3>Spa &amp; Relaxation</h3><p>Calm, soothing treatments that melt away the week and restore your energy.</p></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1522337094846-8a818192de1f?q=80&w=900&auto=format&fit=crop" alt="Getting ready for a special occasion"><div class="card-body"><h3>Bridal &amp; Party Ready</h3><p>Hair, makeup and finishing touches to help you shine at weddings and celebrations.</p></div></div>
+    </div>
+    <p class="note">Service sections shown as a design sample — final services and details to be confirmed with the salon.</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?q=80&w=1100&auto=format&fit=crop" alt="Elegant modern salon interior">
+    <div>
+      <div class="eyebrow">About Royal Touch</div>
+      <h2>A royal welcome in the heart of Muwaileh</h2>
+      <p>Royal Touch ladies salon is a women-owned salon serving ladies in Muwaileh, Sharjah. With a 4.8-star Google rating from 105 reviews, local ladies already trust the salon for their beauty care.</p>
+      <p>This sample shows how a real website could present that trust beautifully — services, gallery and booking, all in one place.</p>
+      <ul class="checks">
+        <li>4.8 stars from 105 Google reviews</li>
+        <li>Women-owned ladies salon in Muwaileh, Sharjah</li>
+        <li>Easy booking by phone or Instagram</li>
+      </ul>
+      <a class="btn btn-gold" href="tel:+971543419404">Book Your Visit</a>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Gallery</div>
+      <h2>A little inspiration for your next visit</h2>
+      <div class="divider"></div>
+      <p>Follow <a href="https://www.instagram.com/royaltouch_ladies_salon/" target="_blank" rel="noopener" style="color:#a07f3a;font-weight:700">@royaltouch_ladies_salon</a> on Instagram for the salon's latest work.</p>
+    </div>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=800&auto=format&fit=crop" alt="Red polished nails">
+      <img src="https://images.unsplash.com/photo-1571875257727-256c39da42af?q=80&w=800&auto=format&fit=crop" alt="Makeup and flowers flat lay">
+      <img src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?q=80&w=800&auto=format&fit=crop" alt="Makeup palette in hand">
+      <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?q=80&w=800&auto=format&fit=crop" alt="Relaxing back treatment">
+    </div>
+    <p class="note">Gallery images are design samples — the salon's own photos would be used on the real website.</p>
+  </div>
+</section>
+
+<section class="grow">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Grow With Google</div>
+      <h2>More ladies can find Royal Touch — here is how</h2>
+      <div class="divider"></div>
+      <p>105 happy reviews already prove the quality. With a website and a properly set up Google profile, even more ladies in Sharjah can discover and book the salon.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="card-body"><div class="icon">◆</div><h3>Show Up in Local Searches</h3><p>When ladies search for a salon near Muwaileh, a website linked to the Google profile helps Royal Touch appear before competitors.</p></div></div>
+      <div class="card"><div class="card-body"><div class="icon">◆</div><h3>Bookings in One Tap</h3><p>Visitors can see services and call to book instantly, instead of searching for a number across social media.</p></div></div>
+      <div class="card"><div class="card-body"><div class="icon">◆</div><h3>Reviews That Build Trust</h3><p>A 4.8-star rating from 105 reviews is powerful proof — a website presents it where new customers decide.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="book">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#a07f3a">Book Your Visit</div>
+    <h2>Ready for your royal touch?</h2>
+    <p>Call the salon or message on Instagram to book your appointment in Muwaileh, Sharjah.</p>
+    <div class="phone">+971 54 341 9404</div>
+    <div class="hero-cta" style="justify-content:center">
+      <a class="btn btn-gold" href="tel:+971543419404">Call to Book</a>
+      <a class="btn btn-navy" href="https://www.instagram.com/royaltouch_ladies_salon/" target="_blank" rel="noopener">Message on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">Royal <span>Touch</span></div>
+  <p>Royal Touch ladies salon · Muwaileh, Sharjah · <a href="tel:+971543419404">+971 54 341 9404</a> · <a href="https://www.instagram.com/royaltouch_ladies_salon/" target="_blank" rel="noopener">@royaltouch_ladies_salon</a></p>
+  <p style="margin-top:.6rem">Sample design preview — not the salon's official website yet.</p>
+</footer>
+
+<div class="mobile-bar">
+  <a href="tel:+971543419404">Call to Book</a>
+  <a href="https://www.instagram.com/royaltouch_ladies_salon/" target="_blank" rel="noopener">Instagram</a>
+</div>
+</body>
+</html>
