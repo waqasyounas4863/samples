@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALJADA Ladies Saloon — Muwaileh, Sharjah | Sample Design</title>
+<meta name="description" content="Sample one-page website design for ALJADA Ladies Saloon in Muwaileh, Sharjah. Hair, nails, facials and makeup in a calm ladies-only setting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --plum:#3d1530; --plum2:#5c2148; --rose:#c96f8a; --blush:#f7e3e8;
+    --cream:#fdf8f4; --gold:#c9a35c; --ink:#2b1a24; --muted:#7a5c6c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Jost',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+
+  .sample-banner{background:var(--gold);color:#2b1d05;text-align:center;
+    font-size:.85rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:9px 14px}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(253,248,244,.94);
+    backdrop-filter:blur(8px);border-bottom:1px solid #efd9e0}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:14px}
+  .brand{font-family:'Playfair Display',serif;font-size:1.45rem;font-weight:700;color:var(--plum);letter-spacing:.04em}
+  .brand small{display:block;font-family:'Jost',sans-serif;font-size:.68rem;font-weight:500;
+    letter-spacing:.34em;text-transform:uppercase;color:var(--rose)}
+  .nav-links{display:flex;gap:26px;font-size:.95rem;font-weight:500;color:var(--plum2)}
+  .nav-links a:hover{color:var(--rose)}
+  .btn{display:inline-block;padding:13px 28px;border-radius:999px;font-weight:600;
+    font-size:.98rem;letter-spacing:.03em;transition:transform .18s ease,box-shadow .18s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-call{background:linear-gradient(135deg,var(--plum2),var(--rose));color:#fff;
+    box-shadow:0 10px 24px rgba(92,33,72,.32)}
+  .btn-ghost{background:#fff;color:var(--plum);border:2px solid var(--rose)}
+  .btn-nav{padding:10px 22px}
+
+  .hero{position:relative;overflow:hidden;
+    background:radial-gradient(900px 480px at 85% -10%,#f3cdd8 0%,transparent 60%),
+               radial-gradient(700px 420px at -10% 110%,#eed9c4 0%,transparent 55%),
+               linear-gradient(160deg,#fdf3f0 0%,#f9e6ec 55%,#f4dce6 100%)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:70px 0 84px}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid #efcfda;
+    color:var(--plum2);border-radius:999px;padding:7px 16px;font-size:.86rem;font-weight:600;
+    box-shadow:0 6px 18px rgba(92,33,72,.10)}
+  .eyebrow .stars{color:var(--gold);letter-spacing:2px}
+  h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,5.4vw,4rem);line-height:1.12;
+    color:var(--plum);margin:22px 0 18px;font-weight:700}
+  h1 em{color:var(--rose);font-style:italic}
+  .hero p.lead{font-size:1.14rem;color:var(--muted);max-width:34rem;font-weight:300}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+  .hero-note{margin-top:18px;font-size:.92rem;color:var(--muted)}
+  .hero-photo{position:relative}
+  .hero-photo img{border-radius:190px 190px 26px 26px;height:540px;width:100%;object-fit:cover;
+    box-shadow:0 34px 60px rgba(61,21,48,.30);border:8px solid #fff}
+  .hero-card{position:absolute;left:-26px;bottom:34px;background:#fff;border-radius:18px;
+    padding:16px 20px;box-shadow:0 18px 40px rgba(61,21,48,.22);max-width:250px}
+  .hero-card strong{font-family:'Playfair Display',serif;color:var(--plum);font-size:1.05rem;display:block}
+  .hero-card span{font-size:.9rem;color:var(--muted)}
+
+  section{padding:84px 0}
+  .sec-head{text-align:center;max-width:42rem;margin:0 auto 48px}
+  .sec-head .kicker{letter-spacing:.34em;text-transform:uppercase;font-size:.74rem;
+    font-weight:600;color:var(--rose)}
+  h2{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,3.6vw,2.6rem);
+    color:var(--plum);margin:12px 0 12px;line-height:1.2}
+  .sec-head p{color:var(--muted);font-weight:300;font-size:1.05rem}
+
+  .services{background:#fff}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .card{border-radius:24px;overflow:hidden;background:var(--cream);
+    border:1px solid #f2dde4;box-shadow:0 14px 34px rgba(92,33,72,.08);
+    transition:transform .2s ease,box-shadow .2s ease}
+  .card:hover{transform:translateY(-6px);box-shadow:0 24px 44px rgba(92,33,72,.16)}
+  .card img{height:215px;width:100%;object-fit:cover}
+  .card-body{padding:24px 24px 28px}
+  .card h3{font-family:'Playfair Display',serif;font-size:1.32rem;color:var(--plum);margin-bottom:8px}
+  .card p{color:var(--muted);font-weight:300;font-size:.99rem}
+  .demo-note{text-align:center;margin-top:34px;font-size:.9rem;color:var(--muted);font-style:italic}
+
+  .about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:54px;align-items:center}
+  .about-photo img{border-radius:26px;height:480px;width:100%;object-fit:cover;
+    box-shadow:0 28px 52px rgba(61,21,48,.24)}
+  .about-copy .kicker{letter-spacing:.34em;text-transform:uppercase;font-size:.74rem;
+    font-weight:600;color:var(--rose)}
+  .about-copy p{color:var(--muted);font-weight:300;font-size:1.06rem;margin-bottom:16px}
+  .ticks{list-style:none;margin:22px 0 30px;display:grid;gap:12px}
+  .ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:500;color:var(--plum2)}
+  .ticks li::before{content:"✿";color:var(--rose);font-size:1.05rem;line-height:1.4}
+
+  .gallery{background:linear-gradient(180deg,#f9e9ef,#fdf8f4)}
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .gallery-grid img{border-radius:20px;height:270px;width:100%;object-fit:cover;
+    box-shadow:0 16px 34px rgba(92,33,72,.16)}
+  .gallery-grid img:nth-child(2),.gallery-grid img:nth-child(4){margin-top:34px}
+
+  .gbp{background:var(--plum);color:#f6e7ee;position:relative;overflow:hidden}
+  .gbp::before{content:"";position:absolute;inset:0;
+    background:radial-gradient(700px 380px at 90% 0%,rgba(201,111,138,.35),transparent 60%),
+               radial-gradient(600px 340px at 0% 100%,rgba(201,163,92,.22),transparent 55%)}
+  .gbp .wrap{position:relative}
+  .gbp h2{color:#fff}
+  .gbp .sec-head p{color:#e5c9d6}
+  .gbp-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .gbp-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
+    border-radius:22px;padding:30px 26px}
+  .gbp-card .icon{font-size:1.9rem;margin-bottom:14px}
+  .gbp-card h3{font-family:'Playfair Display',serif;font-size:1.28rem;margin-bottom:10px;color:#fff}
+  .gbp-card p{color:#e5c9d6;font-weight:300;font-size:.99rem}
+
+  .booking{text-align:center;background:
+    radial-gradient(760px 400px at 50% -20%,#f3cdd8 0%,transparent 62%),var(--cream)}
+  .booking .phone{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,4vw,2.5rem);
+    color:var(--plum);font-weight:700;display:block;margin:8px 0 26px}
+  .booking p{color:var(--muted);font-weight:300;max-width:36rem;margin:0 auto}
+
+  footer{background:var(--plum);color:#d9b8c9;padding:44px 0;text-align:center;font-size:.94rem}
+  footer .brand{color:#fff}
+  footer a{color:#f0c9d8;font-weight:600}
+  footer p{margin-top:10px;font-weight:300}
+
+  .sticky-call{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;display:none;
+    text-align:center;padding:16px;border-radius:999px;font-weight:600;color:#fff;
+    background:linear-gradient(135deg,var(--plum2),var(--rose));
+    box-shadow:0 16px 36px rgba(61,21,48,.4)}
+
+  @media(max-width:900px){
+    .nav-links{display:none}
+    .hero-grid,.about-grid{grid-template-columns:1fr;padding:48px 0 60px}
+    .hero-photo img{height:420px}
+    .hero-card{left:14px}
+    .cards,.gbp-cards{grid-template-columns:1fr}
+    .gallery-grid{grid-template-columns:1fr 1fr}
+    .gallery-grid img{height:200px}
+    .gallery-grid img:nth-child(2),.gallery-grid img:nth-child(4){margin-top:0}
+    section{padding:60px 0}
+    .sticky-call{display:block}
+    body{padding-bottom:76px}
+  }
+</style>
+</head>
+<body>
+
+<div class="sample-banner">Sample Design — Preview Only</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">ALJADA<small>Ladies Saloon · Sharjah</small></a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#book">Book</a>
+    </nav>
+    <a class="btn btn-call btn-nav" href="tel:+971509945051">Call to Book</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="stars">★★★★★</span> 4.7 on Google · 33 reviews</span>
+      <h1>Beauty, calm and care in the heart of <em>Muwaileh</em></h1>
+      <p class="lead">ALJADA Ladies Saloon is a ladies-only salon in Muwaileh, Sharjah —
+        a quiet place to refresh your hair, skin and nails, and leave feeling
+        like yourself again.</p>
+      <div class="hero-cta">
+        <a class="btn btn-call" href="tel:+971509945051">Call +971 50 994 5051</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/aljada_ladiessalon/" target="_blank" rel="noopener">See us on Instagram</a>
+      </div>
+      <p class="hero-note">Ladies only · Muwaileh, Sharjah</p>
+    </div>
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1200&q=80&auto=format&fit=crop"
+           alt="Makeup being applied carefully at a ladies salon">
+      <div class="hero-card">
+        <strong>Loved by local ladies</strong>
+        <span>Rated 4.7 stars from 33 Google reviews.</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Our Services</span>
+      <h2>Everything you need to feel refreshed</h2>
+      <p>From an everyday tidy-up to a special-occasion look, take your time
+         and let our team look after you.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=1000&q=80&auto=format&fit=crop"
+             alt="Hair being blow-dried and styled in a salon">
+        <div class="card-body">
+          <h3>Hair Care &amp; Styling</h3>
+          <p>Cuts, colour, blow-dries and treatments that keep your hair healthy,
+             soft and easy to manage every day.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=1000&q=80&auto=format&fit=crop"
+             alt="Pink nail polish being applied during a manicure">
+        <div class="card-body">
+          <h3>Nails</h3>
+          <p>Manicures and pedicures with careful shaping and polish,
+             so your hands and feet always look neat.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1000&q=80&auto=format&fit=crop"
+             alt="A relaxing facial treatment being applied">
+        <div class="card-body">
+          <h3>Facials &amp; Skin Care</h3>
+          <p>Gentle facials and skin care that cleanse, hydrate and bring back
+             your natural glow.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1457972729786-0411a3b2b626?w=1000&q=80&auto=format&fit=crop"
+             alt="Nail colour being painted on carefully">
+        <div class="card-body">
+          <h3>Henna &amp; Occasion Looks</h3>
+          <p>Henna and finishing touches for weddings, Eid and family celebrations,
+             done with patience and detail.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=1000&q=80&auto=format&fit=crop"
+             alt="Hair being washed at a salon basin">
+        <div class="card-body">
+          <h3>Wash &amp; Treatments</h3>
+          <p>Relaxing washes and nourishing treatments that restore shine
+             and strength to tired hair.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=1000&q=80&auto=format&fit=crop"
+             alt="Elegant dark manicured nails">
+        <div class="card-body">
+          <h3>Bridal &amp; Party Ready</h3>
+          <p>Hair, makeup and nails together for your big day,
+             so you can relax and enjoy every moment.</p>
+        </div>
+      </article>
+    </div>
+    <p class="demo-note">Service sections shown as a design sample — final services and details to be confirmed with the salon.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo">
+      <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&q=80&auto=format&fit=crop"
+           alt="Bright, calm salon interior with styling chairs and mirrors">
+    </div>
+    <div class="about-copy">
+      <span class="kicker">Welcome to ALJADA</span>
+      <h2>A calm corner for the ladies of Sharjah</h2>
+      <p>Tucked in Muwaileh, ALJADA Ladies Saloon is where local ladies come
+         to unwind — whether it is a quick refresh before the weekend or
+         getting ready for a celebration.</p>
+      <p>With a 4.7-star rating from 33 Google reviews, our clients already
+         trust us with their hair, skin and nails. Now it is easier than ever
+         to find us, see our work and book your visit.</p>
+      <ul class="ticks">
+        <li>Ladies-only, private and comfortable</li>
+        <li>Rated 4.7 stars by 33 Google reviewers</li>
+        <li>Easy to reach in Muwaileh, Sharjah</li>
+        <li>Book in seconds by phone or Instagram</li>
+      </ul>
+      <a class="btn btn-call" href="tel:+971509945051">Book Your Visit</a>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Gallery</span>
+      <h2>A little inspiration for your next visit</h2>
+      <p>See more of our latest work every week on Instagram
+         <a href="https://www.instagram.com/aljada_ladiessalon/" target="_blank" rel="noopener"><strong>@aljada_ladiessalon</strong></a>.</p>
+    </div>
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=800&q=80&auto=format&fit=crop" alt="Beautiful voluminous styled hair">
+      <img src="https://images.unsplash.com/photo-1526045478516-99145907023c?w=800&q=80&auto=format&fit=crop" alt="Makeup brushes ready for a fresh look">
+      <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=800&q=80&auto=format&fit=crop" alt="Makeup palette and beauty essentials">
+      <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=80&auto=format&fit=crop" alt="Elegant manicured nails">
+    </div>
+  </div>
+</section>
+
+<section class="gbp">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Grow With Google</span>
+      <h2>More ladies can find ALJADA — here is how</h2>
+      <p>Right now the salon has great reviews but no website, and its Google
+         profile is still unclaimed. A simple website plus a claimed profile
+         turns searches into bookings.</p>
+    </div>
+    <div class="gbp-cards">
+      <div class="gbp-card">
+        <div class="icon">🔍</div>
+        <h3>Appear in local searches</h3>
+        <p>When ladies nearby search “ladies salon near me” or “salon in Muwaileh”,
+           a claimed Google profile and website help ALJADA show up with photos,
+           services and reviews.</p>
+      </div>
+      <div class="gbp-card">
+        <div class="icon">📞</div>
+        <h3>More calls and bookings</h3>
+        <p>One-tap call buttons, clear services and a booking page mean fewer
+           missed enquiries — clients can reach you in seconds, not scroll past.</p>
+      </div>
+      <div class="gbp-card">
+        <div class="icon">⭐</div>
+        <h3>Reviews that build trust</h3>
+        <p>Your 4.7 stars already speak for you. Replying to reviews and adding
+           fresh photos keeps that trust growing and brings new clients in.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="book">
+  <div class="wrap">
+    <span class="kicker" style="letter-spacing:.34em;text-transform:uppercase;font-size:.74rem;font-weight:600;color:var(--rose)">Book Your Visit</span>
+    <h2>Ready for a little time for yourself?</h2>
+    <p>Call us or message us on Instagram to book your appointment
+       at ALJADA Ladies Saloon, Muwaileh, Sharjah.</p>
+    <a class="phone" href="tel:+971509945051">+971 50 994 5051</a>
+    <div class="hero-cta" style="justify-content:center;margin-top:0">
+      <a class="btn btn-call" href="tel:+971509945051">Call to Book</a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/aljada_ladiessalon/" target="_blank" rel="noopener">Message on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">ALJADA</div>
+    <p>Ladies Saloon · Muwaileh, Sharjah ·
+       <a href="tel:+971509945051">+971 50 994 5051</a> ·
+       <a href="https://www.instagram.com/aljada_ladiessalon/" target="_blank" rel="noopener">@aljada_ladiessalon</a></p>
+    <p>Sample design preview — not the salon’s official website yet.</p>
+  </div>
+</footer>
+
+<a class="sticky-call" href="tel:+971509945051">📞 Call to Book — +971 50 994 5051</a>
+
+</body>
+</html>
