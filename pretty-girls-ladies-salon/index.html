@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pretty Girls Ladies Salon — Abu Dhabi | Sample Design</title>
+<meta name="description" content="Sample website design for Pretty Girls Ladies Salon, Abu Dhabi. Hair, nails, makeup, facials and spa care for ladies, with easy booking by phone or Instagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,600&family=Nunito+Sans:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--lilac:#8b6cc9;--lav:#cdbcf0;--lav2:#efe9fd;--blush:#f6c6d9;--pink:#e56aa0;--ink:#3d2c54;--mut:#6f6285;--white:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Nunito Sans',sans-serif;color:var(--ink);background:#fdfaff;line-height:1.65}
+img{width:100%;height:100%;object-fit:cover;display:block}
+a{text-decoration:none}
+.banner{background:linear-gradient(90deg,var(--lilac),var(--pink));color:#fff;text-align:center;font-weight:900;letter-spacing:.18em;font-size:.78rem;padding:.55rem 1rem;text-transform:uppercase}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:2px solid var(--lav2)}
+.nav{max-width:1160px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.8rem 1.2rem;gap:1rem}
+.logo{font-family:Fraunces,serif;font-size:1.35rem;font-weight:700;color:var(--ink)}
+.logo span{color:var(--pink)}
+.logo small{display:block;font-family:'Nunito Sans';font-size:.62rem;letter-spacing:.32em;color:var(--lilac);font-weight:900}
+.navlinks{display:flex;gap:1.4rem;font-weight:800;font-size:.92rem}
+.navlinks a{color:var(--mut)}
+.btn{display:inline-block;padding:.85rem 1.7rem;border-radius:999px;font-weight:900;transition:.2s}
+.btn-pink{background:linear-gradient(135deg,var(--pink),var(--lilac));color:#fff;box-shadow:0 10px 24px rgba(229,106,160,.35)}
+.btn-white{background:#fff;color:var(--lilac);border:2px solid var(--lav)}
+.btn:hover{transform:translateY(-2px)}
+.hero{position:relative;overflow:hidden;background:radial-gradient(600px 400px at 85% 10%,var(--blush),transparent 60%),radial-gradient(700px 500px at 5% 90%,var(--lav),transparent 55%),linear-gradient(160deg,#f7f1ff,#fff0f6)}
+.hero-in{max-width:1160px;margin:auto;padding:4.5rem 1.2rem 5rem;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.eyebrow{letter-spacing:.3em;font-weight:900;font-size:.75rem;color:var(--pink);text-transform:uppercase}
+h1{font-family:Fraunces,serif;font-size:clamp(2.4rem,5vw,3.9rem);line-height:1.08;margin:.8rem 0 1rem}
+h1 em{color:var(--lilac)}
+.hero p{color:var(--mut);font-size:1.08rem;max-width:520px}
+.hero-btns{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.8rem}
+.chips{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.chip{background:#fff;border:2px solid var(--lav2);color:var(--lilac);font-weight:900;font-size:.82rem;padding:.35rem .9rem;border-radius:999px}
+.hero-img{position:relative;height:520px;border-radius:220px 220px 28px 28px;overflow:hidden;border:8px solid #fff;box-shadow:0 30px 60px rgba(139,108,201,.35)}
+.float{position:absolute;left:-14px;bottom:34px;background:#fff;border-radius:18px;padding:.9rem 1.2rem;box-shadow:0 16px 36px rgba(61,44,84,.22);font-weight:900}
+.float small{display:block;color:var(--mut);font-weight:700}
+.strip{background:var(--ink);color:#fff}
+.strip-in{max-width:1160px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding:1.3rem 1rem;gap:1rem}
+.strip b{font-family:Fraunces,serif;font-size:1.25rem;color:var(--blush);display:block}
+.strip span{font-size:.85rem;color:#d9d0ee}
+section{max-width:1160px;margin:auto;padding:4.5rem 1.2rem}
+.center{text-align:center}
+h2{font-family:Fraunces,serif;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.15;margin:.6rem 0 .8rem}
+.sub{color:var(--mut);max-width:640px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.6rem}
+.card{background:#fff;border-radius:24px;overflow:hidden;border:2px solid var(--lav2);box-shadow:0 14px 34px rgba(139,108,201,.12)}
+.card .ph{height:200px}
+.card .bd{padding:1.3rem 1.4rem 1.5rem}
+.card h3{font-family:Fraunces,serif;font-size:1.25rem;margin-bottom:.4rem}
+.card p{color:var(--mut);font-size:.95rem}
+.note{margin-top:1.6rem;text-align:center;color:var(--mut);font-size:.9rem;font-style:italic}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.about .ph{height:440px;border-radius:28px;overflow:hidden;box-shadow:0 24px 48px rgba(139,108,201,.28)}
+.about p{color:var(--mut);margin-bottom:1rem}
+.tick{list-style:none;margin:1.2rem 0 1.8rem}
+.tick li{padding:.45rem 0 .45rem 2rem;position:relative;font-weight:800}
+.tick li::before{content:"✿";position:absolute;left:0;color:var(--pink)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem}
+.gal .ph{height:260px;border-radius:20px;overflow:hidden}
+.gal .ph:nth-child(odd){transform:translateY(18px)}
+.google-wrap{background:linear-gradient(150deg,var(--lilac),#6d4fb3 55%,var(--pink));color:#fff;border-radius:36px;padding:3.2rem 2.4rem}
+.google-wrap .eyebrow{color:var(--blush)}
+.google-wrap h2{color:#fff}
+.google-wrap .sub{color:#efe6ff}
+.gcard{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);border-radius:22px;padding:1.6rem}
+.gcard h3{font-family:Fraunces,serif;font-size:1.3rem;margin-bottom:.5rem}
+.gcard p{color:#f3edff;font-size:.95rem}
+.book{text-align:center;background:radial-gradient(500px 300px at 50% 0%,var(--blush),transparent 65%),var(--lav2);border-radius:36px;padding:3.5rem 1.5rem}
+.phone{font-family:Fraunces,serif;font-size:clamp(1.7rem,4vw,2.6rem);font-weight:700;color:var(--lilac);display:block;margin:.6rem 0 1.6rem}
+footer{background:var(--ink);color:#cfc4e8;text-align:center;padding:2.4rem 1.2rem;font-size:.92rem}
+footer .logo{color:#fff;margin-bottom:.6rem}
+footer a{color:var(--blush);font-weight:800}
+.mobile-bar{display:none}
+@media(max-width:860px){
+.navlinks{display:none}
+.hero-in,.about{grid-template-columns:1fr}
+.hero-img{height:420px}
+.grid{grid-template-columns:1fr}
+.gal{grid-template-columns:1fr 1fr}
+.gal .ph:nth-child(odd){transform:none}
+.strip-in{grid-template-columns:1fr 1fr}
+.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#fff;border-top:2px solid var(--lav2);padding:.6rem;gap:.6rem}
+.mobile-bar a{flex:1;text-align:center;padding:.8rem;border-radius:999px;font-weight:900}
+body{padding-bottom:64px}
+}
+</style>
+</head>
+<body>
+<div class="banner">Sample Design — Preview Only</div>
+<header><div class="nav">
+<div class="logo">Pretty <span>Girls</span><small>LADIES SALON · ABU DHABI</small></div>
+<nav class="navlinks"><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#google">Grow With Google</a></nav>
+<a class="btn btn-pink" href="tel:+971585939259">Call to Book</a>
+</div></header>
+
+<div class="hero"><div class="hero-in">
+<div>
+<div class="eyebrow">Abu Dhabi · Ladies Salon</div>
+<h1>Pretty hair, pretty nails, <em>pretty you.</em></h1>
+<p>Welcome to Pretty Girls Ladies Salon in Abu Dhabi — a friendly place for ladies to refresh their hair, nails, skin and makeup, and leave feeling confident and cared for.</p>
+<div class="hero-btns">
+<a class="btn btn-pink" href="tel:+971585939259">Call +971 58 593 9259</a>
+<a class="btn btn-white" href="https://www.instagram.com/pretty_girls_ladies_salon/">See Us on Instagram</a>
+</div>
+<div class="chips"><span class="chip">Hair</span><span class="chip">Nails</span><span class="chip">Makeup</span><span class="chip">Facials</span><span class="chip">Spa Care</span></div>
+</div>
+<div style="position:relative">
+<div class="hero-img"><img src="https://images.pexels.com/photos/2681751/pexels-photo-2681751.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Glamorous makeup look at a ladies salon"></div>
+<div class="float">Easy Booking<small>Call or message on Instagram</small></div>
+</div>
+</div></div>
+
+<div class="strip"><div class="strip-in">
+<div><b>Abu Dhabi</b><span>Your local ladies salon</span></div>
+<div><b>Ladies Salon</b><span>Care made for women</span></div>
+<div><b>One Tap</b><span>Call to book your visit</span></div>
+<div><b>Instagram</b><span>@pretty_girls_ladies_salon</span></div>
+</div></div>
+
+<section id="services">
+<div class="center"><div class="eyebrow">Our Services</div>
+<h2>Everything you need to feel your prettiest</h2>
+<p class="sub">From everyday hair care to occasion makeup, choose the treatment that suits your day — then book in one tap.</p></div>
+<div class="grid">
+<div class="card"><div class="ph"><img src="https://images.pexels.com/photos/3993320/pexels-photo-3993320.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Hair styling and blow-dry in a salon"></div><div class="bd"><h3>Hair Care &amp; Styling</h3><p>Cuts, colour, blow-dries and styling to keep your hair healthy, shiny and full of life.</p></div></div>
+<div class="card"><div class="ph"><img src="https://images.pexels.com/photos/3997391/pexels-photo-3997391.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Manicure and nail care"></div><div class="bd"><h3>Nails &amp; Manicure</h3><p>Neat, pretty nails with careful shaping, polish and finishing touches for every occasion.</p></div></div>
+<div class="card"><div class="ph"><img src="https://images.pexels.com/photos/457703/pexels-photo-457703.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Makeup application for a special occasion"></div><div class="bd"><h3>Makeup &amp; Occasion Looks</h3><p>Soft everyday makeup or a full glam look for parties, photos and special days.</p></div></div>
+<div class="card"><div class="ph"><img src="https://images.pexels.com/photos/6663363/pexels-photo-6663363.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Relaxing facial treatment"></div><div class="bd"><h3>Facials &amp; Skin Care</h3><p>Gentle facial care to cleanse, refresh and bring back your natural glow.</p></div></div>
+<div class="card"><div class="ph"><img src="https://images.pexels.com/photos/3757952/pexels-photo-3757952.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Spa relaxation treatment"></div><div class="bd"><h3>Spa &amp; Relaxation</h3><p>Slow down and unwind with soothing spa care that leaves you calm and refreshed.</p></div></div>
+<div class="card"><div class="ph"><img src="https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Natural beauty oils and rose petals"></div><div class="bd"><h3>Glow Rituals</h3><p>Nourishing beauty rituals for soft skin, healthy hair and that fresh, pretty feeling.</p></div></div>
+</div>
+<p class="note">Service sections are shown as a design sample — final services and details to be confirmed with the salon.</p>
+</section>
+
+<section id="about"><div class="about">
+<div class="ph"><img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Hair wash and care at the salon basin"></div>
+<div>
+<div class="eyebrow">About Us</div>
+<h2>A pretty little salon in the heart of Abu Dhabi</h2>
+<p>Pretty Girls Ladies Salon is a ladies salon in Abu Dhabi where women can enjoy hair, nail, skin and makeup care in one friendly place.</p>
+<p>With a website like this, new customers can see your services, find you easily on Google, and book by phone or Instagram without any confusion.</p>
+<ul class="tick">
+<li>Ladies salon in Abu Dhabi</li>
+<li>Hair, nails, makeup, facials and spa care</li>
+<li>Easy booking by phone or Instagram</li>
+<li>Follow our latest work on Instagram</li>
+</ul>
+<a class="btn btn-pink" href="https://www.instagram.com/pretty_girls_ladies_salon/">Follow @pretty_girls_ladies_salon</a>
+</div>
+</div></section>
+
+<section id="gallery">
+<div class="center"><div class="eyebrow">Gallery</div>
+<h2>A little inspiration for your next visit</h2>
+<p class="sub">Pretty details, fresh colours and relaxing moments — imagine your next salon day.</p></div>
+<div class="gal">
+<div class="ph"><img src="https://images.pexels.com/photos/3997388/pexels-photo-3997388.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pretty red manicured nails"></div>
+<div class="ph"><img src="https://images.pexels.com/photos/3737594/pexels-photo-3737594.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Facial roller and natural skin care"></div>
+<div class="ph"><img src="https://images.pexels.com/photos/3993326/pexels-photo-3993326.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bright modern salon interior"></div>
+<div class="ph"><img src="https://images.pexels.com/photos/457704/pexels-photo-457704.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Makeup palette with pretty colours"></div>
+</div>
+<p class="note">Gallery photos are design samples. Your real salon photos can take their place on the final website.</p>
+</section>
+
+<section id="google"><div class="google-wrap">
+<div class="center"><div class="eyebrow">Grow With Google</div>
+<h2>More ladies can find Pretty Girls — here is how</h2>
+<p class="sub">A complete website and a well-kept Google profile help new customers discover the salon, trust it, and book with confidence.</p></div>
+<div class="grid">
+<div class="gcard"><h3>Show Up in Local Searches</h3><p>When ladies in Abu Dhabi search for a salon near them, a website with your services and area helps Google show Pretty Girls to the right customers.</p></div>
+<div class="gcard"><h3>Fresh Photos &amp; Correct Info</h3><p>Updated photos of your real work, correct phone number and a clear services list make your Google profile look active, professional and easy to choose.</p></div>
+<div class="gcard"><h3>Reviews That Build Trust</h3><p>Inviting happy customers to share their experience, and replying kindly to every review, builds trust and brings more bookings over time.</p></div>
+</div>
+</div></section>
+
+<section><div class="book">
+<div class="eyebrow">Book Your Visit</div>
+<h2>Ready to feel pretty?</h2>
+<p class="sub">Call the salon or send a message on Instagram, to book a time that suits you.</p>
+<a class="phone" href="tel:+971585939259">+971 58 593 9259</a>
+<div class="hero-btns" style="justify-content:center;margin-top:0">
+<a class="btn btn-pink" href="tel:+971585939259">Call to Book</a>
+<a class="btn btn-white" href="https://www.instagram.com/pretty_girls_ladies_salon/">Message on Instagram</a>
+</div>
+</div></section>
+
+<footer>
+<div class="logo">Pretty <span>Girls</span></div>
+<p>Pretty Girls Ladies Salon · Abu Dhabi · <a href="tel:+971585939259">+971 58 593 9259</a> · <a href="https://www.instagram.com/pretty_girls_ladies_salon/">@pretty_girls_ladies_salon</a></p>
+<p style="margin-top:.6rem">Sample design preview — not the salon's official website yet.</p>
+</footer>
+
+<div class="mobile-bar">
+<a class="btn-pink" href="tel:+971585939259">Call to Book</a>
+<a class="btn-white" href="https://www.instagram.com/pretty_girls_ladies_salon/">Instagram</a>
+</div>
+</body>
+</html>
