@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deepika Rose Ladies Salon — International City, Dubai | Sample Design</title>
+<meta name="description" content="Sample website design for Deepika Rose Ladies Salon in International City, Dubai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f7f1e5;--cream:#fffaf0;--sage:#7d8c6f;--sage-d:#4c5a43;--terra:#c96f4a;--terra-d:#a8552f;--ink:#2e2a24;--muted:#6f675a;--line:#e3d7c3}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--ivory);color:var(--ink);line-height:1.65}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.banner{background:var(--sage-d);color:#fff;text-align:center;padding:9px 16px;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase}
+header{position:sticky;top:0;z-index:50;background:rgba(247,241,229,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-family:'Fraunces',serif;font-size:1.45rem;line-height:1.1}
+.logo span{color:var(--terra);font-style:italic}
+.logo small{display:block;font-family:'Jost',sans-serif;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.nav-links{display:flex;gap:26px;font-size:.92rem;letter-spacing:.08em;text-transform:uppercase}
+.nav-links a:hover{color:var(--terra)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:999px;font-weight:500;letter-spacing:.04em;transition:.25s;border:2px solid transparent}
+.btn-wa{background:#25d366;color:#08351a;box-shadow:0 10px 24px rgba(37,211,102,.35)}
+.btn-wa:hover{background:#1eb856;transform:translateY(-2px)}
+.btn-call{background:var(--terra);color:#fff;box-shadow:0 10px 24px rgba(201,111,74,.35)}
+.btn-call:hover{background:var(--terra-d);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--sage-d);color:var(--sage-d);background:transparent}
+.btn-ghost:hover{background:var(--sage-d);color:#fff}
+.btn-sm{padding:10px 20px;font-size:.92rem}
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 500px at 85% -10%,#e9dcc0 0,transparent 60%),radial-gradient(700px 420px at -10% 110%,#dfe3d2 0,transparent 55%),var(--ivory)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 0 72px}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:.78rem;color:var(--terra-d);font-weight:600;margin-bottom:16px}
+h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(2.5rem,5.4vw,4.1rem);line-height:1.08}
+h1 em{color:var(--sage-d)}
+.hero p.lead{margin:22px 0 8px;font-size:1.14rem;color:var(--muted);max-width:520px}
+.rating{display:inline-flex;align-items:center;gap:10px;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:8px 18px;margin:18px 0 26px;font-weight:500;box-shadow:0 6px 18px rgba(76,90,67,.10)}
+.stars{color:#e8a33d;letter-spacing:2px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.collage{position:relative;height:560px}
+.collage .main{position:absolute;inset:0 12% 14% 0;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px rgba(46,42,36,.25)}
+.collage .small{position:absolute;right:0;bottom:0;width:52%;height:52%;border-radius:24px;overflow:hidden;border:8px solid var(--ivory);box-shadow:0 24px 48px rgba(46,42,36,.28)}
+.collage .tag{position:absolute;left:-8px;bottom:26px;background:var(--sage-d);color:#fff;padding:14px 20px;border-radius:16px;box-shadow:0 16px 34px rgba(76,90,67,.4);max-width:250px}
+.collage .tag b{font-family:'Fraunces',serif;font-size:1.15rem;display:block}
+.collage .tag span{font-size:.88rem;opacity:.9}
+/* marquee */
+.strip{background:var(--terra);color:#fff;overflow:hidden;padding:13px 0}
+.strip div{display:flex;gap:44px;white-space:nowrap;font-family:'Fraunces',serif;font-style:italic;font-size:1.05rem;justify-content:center;flex-wrap:wrap;padding:0 16px}
+/* sections */
+section{padding:78px 0}
+.sec-head{max-width:680px;margin-bottom:44px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+h2{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(2rem,4vw,2.9rem);line-height:1.15}
+h2 em{color:var(--terra)}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:1.05rem}
+.note{font-size:.9rem;color:var(--muted);font-style:italic;margin-top:18px}
+/* services rows */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--cream);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 44px rgba(46,42,36,.14)}
+.card .ph{height:210px;overflow:hidden}
+.card .ph img{transition:.5s}
+.card:hover .ph img{transform:scale(1.06)}
+.card .bd{padding:24px}
+.card h3{font-family:'Fraunces',serif;font-size:1.35rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.98rem}
+.num{font-family:'Fraunces',serif;font-style:italic;color:var(--terra);font-size:1rem}
+/* about */
+.about{background:var(--sage-d);color:#f2efe4;border-radius:36px;margin:0 18px}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;align-items:center}
+.about .ph{height:480px;border-radius:26px;overflow:hidden;box-shadow:0 26px 52px rgba(0,0,0,.35)}
+.about h2{color:#fff}
+.about h2 em{color:#e9c39a}
+.about p{color:#dde2d2;margin-top:16px;font-size:1.05rem}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px;text-align:center}
+.fact b{font-family:'Fraunces',serif;font-size:1.6rem;display:block;color:#fff}
+.fact span{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:#cdd5bf}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:16px}
+.gal figure{border-radius:20px;overflow:hidden}
+.gal .tall{grid-row:span 2}
+.gal .wide{grid-column:span 2}
+/* google */
+.google{background:linear-gradient(160deg,#fffaf0,#f1e7d2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.g-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:0 14px 30px rgba(46,42,36,.07)}
+.g-card .ico{width:54px;height:54px;border-radius:16px;background:#eef1e6;display:grid;place-items:center;font-size:1.5rem;margin-bottom:18px}
+.g-card h3{font-family:'Fraunces',serif;font-size:1.3rem;margin-bottom:9px}
+.g-card p{color:var(--muted);font-size:.98rem}
+/* booking */
+.book{text-align:center}
+.book .box{background:var(--terra);color:#fff;border-radius:36px;padding:64px 28px;position:relative;overflow:hidden}
+.book .box:before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.12);top:-210px;right:-120px}
+.book h2{color:#fff;position:relative}
+.book p{color:#ffe9dc;max-width:560px;margin:16px auto 8px;position:relative;font-size:1.06rem}
+.phone{font-family:'Fraunces',serif;font-size:clamp(1.7rem,4vw,2.5rem);display:block;margin:14px 0 28px;position:relative}
+.book .hero-cta{justify-content:center;position:relative}
+.book .btn-ghost{border-color:#fff;color:#fff}
+.book .btn-ghost:hover{background:#fff;color:var(--terra-d)}
+footer{padding:44px 0 110px;text-align:center;color:var(--muted)}
+footer .logo{color:var(--ink);margin-bottom:10px}
+.mobile-bar{display:none}
+@media(max-width:900px){
+.nav-links{display:none}
+.hero-grid,.about-grid{grid-template-columns:1fr}
+.collage{height:440px}
+.svc,.g-grid{grid-template-columns:1fr 1fr}
+.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+.about{margin:0 10px}
+.about .ph{height:340px}
+}
+@media(max-width:580px){
+.svc,.g-grid,.facts{grid-template-columns:1fr}
+.collage{height:400px}
+.collage .tag{left:6px}
+section{padding:56px 0}
+.mobile-bar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px}
+.mobile-bar a{flex:1;justify-content:center;padding:15px 10px}
+}
+</style>
+</head>
+<body>
+<div class="banner">Sample Design — Preview Only</div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">Deepika <span>Rose</span><small>Ladies Salon · Dubai</small></a>
+    <nav class="nav-links">
+      <a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#book">Book</a>
+    </nav>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/message/EHRYN2RFXVNDK1" target="_blank" rel="noopener">WhatsApp Us</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">International City · Dubai</div>
+      <h1>A calm little salon, <em>made for ladies.</em></h1>
+      <p class="lead">Deepika Rose Ladies Salon is a women-owned salon in the heart of International City — a relaxed space to refresh your hair, nails and skin, and leave feeling like yourself again.</p>
+      <div class="rating"><span class="stars">★★★★★</span> 4.8 on Google · 45 reviews</div>
+      <div class="hero-cta">
+        <a class="btn btn-wa" href="https://wa.me/message/EHRYN2RFXVNDK1" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+971507490749">Call the Salon</a>
+      </div>
+    </div>
+    <div class="collage">
+      <div class="main"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=1100&q=80" alt="Hair being blow-dried and styled in a ladies salon"></div>
+      <div class="small"><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=80" alt="Manicure being finished with care"></div>
+      <div class="tag"><b>Women-owned</b><span>Run with care, right here in International City.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="strip"><div><span>Hair</span><span>✿</span><span>Nails</span><span>✿</span><span>Skin Care</span><span>✿</span><span>Makeup</span><span>✿</span><span>Occasion Looks</span><span>✿</span><span>Relax &amp; Refresh</span></div></div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Our Services</div>
+      <h2>Everything you need to <em>feel refreshed</em></h2>
+      <p>From an everyday tidy-up to getting ready for a special day, here is the kind of care a visit can include.</p>
+    </div>
+    <div class="svc">
+      <article class="card"><div class="ph"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=80" alt="Bright salon styling chairs and mirrors"></div><div class="bd"><span class="num">01</span><h3>Hair Care &amp; Styling</h3><p>Cuts, colour, blow-dries and treatments that bring tired hair back to life.</p></div></article>
+      <article class="card"><div class="ph"><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=80" alt="Relaxing facial treatment in progress"></div><div class="bd"><span class="num">02</span><h3>Facials &amp; Skin Care</h3><p>Gentle facials and skin care to cleanse, calm and restore your natural glow.</p></div></article>
+      <article class="card"><div class="ph"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80" alt="Makeup brushes and beauty essentials laid out neatly"></div><div class="bd"><span class="num">03</span><h3>Makeup &amp; Occasion Looks</h3><p>Soft everyday makeup or a polished look for parties, photos and celebrations.</p></div></article>
+      <article class="card"><div class="ph"><img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80" alt="Relaxing oil treatment for hands"></div><div class="bd"><span class="num">04</span><h3>Relax &amp; Unwind</h3><p>Quiet, unhurried treatments that help you switch off and recharge.</p></div></article>
+      <article class="card"><div class="ph"><img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?auto=format&fit=crop&w=800&q=80" alt="Eyeshadow palette ready for a makeup session"></div><div class="bd"><span class="num">05</span><h3>Brows &amp; Beauty Details</h3><p>The small finishing touches — brows, lashes and details that complete a look.</p></div></article>
+      <article class="card"><div class="ph"><img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?auto=format&fit=crop&w=800&q=80" alt="Woman with long styled hair"></div><div class="bd"><span class="num">06</span><h3>Colour &amp; Transformations</h3><p>A fresh shade or a whole new style, planned around what suits you.</p></div></article>
+    </div>
+    <p class="note">Service sections are shown as a design sample — final services and details to be confirmed with the salon.</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="ph"><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1000&q=80" alt="Elegant salon interior with round mirrors"></div>
+    <div>
+      <div class="eyebrow" style="color:#e9c39a">About the Salon</div>
+      <h2>Loved by ladies in <em>International City</em></h2>
+      <p>Deepika Rose is a women-owned ladies salon in International City, Dubai. Clients already rate it 4.8 stars on Google — the kind of place neighbours recommend to each other.</p>
+      <p>This sample shows how a simple website could help even more ladies nearby find the salon, see what it offers, and book in one tap.</p>
+      <div class="facts">
+        <div class="fact"><b>4.8★</b><span>Google Rating</span></div>
+        <div class="fact"><b>45</b><span>Google Reviews</span></div>
+        <div class="fact"><b>Dubai</b><span>International City</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">Gallery</div>
+      <h2>A little inspiration for <em>your next visit</em></h2>
+    </div>
+    <div class="gal">
+      <figure class="tall"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=700&q=80" alt="Spa towel, lotion and tulips in a calm setting"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=700&q=80" alt="Makeup brushes in a holder"></figure>
+      <figure class="wide"><img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=1000&q=80" alt="Neat manicured nails resting on a soft surface"></figure>
+      <figure><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=700&q=80" alt="Brow treatment being done with care"></figure>
+      <figure class="wide"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=1000&q=80" alt="Stylist finishing a blow-dry"></figure>
+    </div>
+    <p class="note" style="text-align:center">Gallery images are design samples — the final website can use the salon's own photos.</p>
+  </div>
+</section>
+
+<section class="google">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">Grow With Google</div>
+      <h2>More ladies can find Deepika Rose — <em>here is how</em></h2>
+      <p>Right now the salon has great reviews but no website, so ladies searching nearby may choose a competitor first. A website plus a complete Google profile changes that.</p>
+    </div>
+    <div class="g-grid">
+      <div class="g-card"><div class="ico">🔍</div><h3>Show Up in Local Searches</h3><p>When ladies in International City search for a salon near them, a website and complete Google profile help Deepika Rose appear — not just competitors.</p></div>
+      <div class="g-card"><div class="ico">💬</div><h3>Bookings in One Tap</h3><p>WhatsApp and call buttons on every page turn a search into a booking, without the client having to hunt for a number.</p></div>
+      <div class="g-card"><div class="ico">⭐</div><h3>Reviews That Build Trust</h3><p>The 4.8-star rating from 45 reviews is already strong. A website puts that trust front and centre for every new visitor.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="box">
+      <div class="eyebrow" style="color:#ffe9dc">Book Your Visit</div>
+      <h2>Ready when you are</h2>
+      <p>Message the salon on WhatsApp or give them a call to book your appointment in International City, Dubai.</p>
+      <a class="phone" href="tel:+971507490749">+971 50 749 0749</a>
+      <div class="hero-cta">
+        <a class="btn btn-wa" href="https://wa.me/message/EHRYN2RFXVNDK1" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+971507490749">Call the Salon</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo">Deepika <span>Rose</span></div>
+    <p>Deepika Rose Ladies Salon · International City, Dubai · <a href="tel:+971507490749">+971 50 749 0749</a></p>
+    <p style="margin-top:8px;font-size:.9rem">Sample design preview — not the salon's official website yet.</p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-wa" href="https://wa.me/message/EHRYN2RFXVNDK1" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn btn-call" href="tel:+971507490749">Call Now</a>
+</div>
+</body>
+</html>
