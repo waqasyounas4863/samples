@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zainab Ladies Saloon — Ladies Salon in Al Rashidiya 3, Ajman</title>
+<meta name="description" content="Zainab Ladies Saloon in Al Rashidiya 3, Ajman. Hair, facial, manicure, pedicure, waxing, threading, Moroccan bath, henna and bridal services. Open daily 11am–11pm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --emerald:#0b3d2e; --emerald-2:#10503c; --gold:#c9a24b; --gold-soft:#e8d5a8;
+  --cream:#fbf6ec; --cream-2:#f4ead6; --ink:#22302a; --muted:#5d6b63; --white:#fff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.18;color:var(--emerald)}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;font-weight:600;color:var(--gold)}
+.sample-banner{background:#2a2a2a;color:#f2e7cf;text-align:center;font-size:.8rem;letter-spacing:.06em;padding:8px 14px}
+.sample-banner b{color:var(--gold-soft)}
+header{position:sticky;top:0;z-index:50;background:rgba(251,246,236,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e7dbc2}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:700;color:var(--emerald)}
+.logo span{color:var(--gold)}
+.logo small{display:block;font-family:'Jost',sans-serif;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.nav-links{display:flex;gap:26px;font-size:.92rem;font-weight:500}
+.nav-links a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:13px 28px;border-radius:999px;font-weight:600;font-size:.95rem;letter-spacing:.03em;transition:.25s;border:2px solid transparent}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:#b18d38;transform:translateY(-2px)}
+.btn-outline{border-color:var(--gold-soft);color:#fff;background:transparent}
+.btn-outline:hover{background:rgba(255,255,255,.14)}
+.btn-wa{background:#1faa55;color:#fff}
+.btn-wa:hover{background:#178a44;transform:translateY(-2px)}
+.hero{position:relative;background:var(--emerald);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 85% 15%,rgba(201,162,75,.35),transparent 60%)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:74px 0 82px}
+.hero h1{color:#fff;font-size:clamp(2.4rem,5vw,3.7rem);margin:14px 0 16px}
+.hero h1 em{color:var(--gold-soft)}
+.hero p.lead{font-size:1.12rem;font-weight:300;color:#e9f0ea;max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 26px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px}
+.hero-facts li{list-style:none;border:1px solid rgba(232,213,168,.5);border-radius:999px;padding:7px 16px;font-size:.85rem;color:var(--gold-soft)}
+.hero-img{border-radius:200px 200px 22px 22px;overflow:hidden;border:3px solid rgba(201,162,75,.65);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.hero-img img{width:100%;height:560px;object-fit:cover}
+section{padding:82px 0}
+.sec-head{max-width:680px;margin:0 auto 46px;text-align:center}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin:12px 0 12px}
+.sec-head p{color:var(--muted)}
+.divider{width:74px;height:2px;background:var(--gold);margin:18px auto 0;position:relative}
+.divider::after{content:"◆";position:absolute;top:-11px;left:50%;transform:translateX(-50%);color:var(--gold);font-size:.8rem;background:inherit;padding:0 6px}
+.services{background:var(--white)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:var(--cream);border:1px solid #eee0c4;border-radius:18px;padding:30px 26px;transition:.25s}
+.svc:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(11,61,46,.12);border-color:var(--gold)}
+.svc .icon{width:52px;height:52px;border-radius:50%;background:var(--emerald);color:var(--gold-soft);display:flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:16px}
+.svc h3{font-size:1.22rem;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:.95rem}
+.prices{background:linear-gradient(160deg,var(--emerald) 0%,var(--emerald-2) 100%);color:#fff}
+.prices .sec-head h2{color:#fff}
+.prices .sec-head p{color:#d8e4da}
+.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 54px;max-width:900px;margin:0 auto}
+.price-row{display:flex;align-items:baseline;gap:12px;padding:13px 4px;border-bottom:1px dashed rgba(232,213,168,.4)}
+.price-row .name{font-size:1.02rem}
+.price-row .dots{flex:1;border-bottom:1px dotted rgba(232,213,168,.55);transform:translateY(-4px)}
+.price-row .amt{font-family:'Playfair Display',serif;font-size:1.18rem;color:var(--gold-soft);white-space:nowrap}
+.price-note{text-align:center;margin-top:30px;font-size:.88rem;color:#cfddd1}
+.price-cta{text-align:center;margin-top:24px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.about-img{border-radius:22px;overflow:hidden;box-shadow:0 24px 48px rgba(11,61,46,.18)}
+.about-img img{width:100%;height:480px;object-fit:cover}
+.about-copy h2{font-size:clamp(1.9rem,3.4vw,2.5rem);margin:12px 0 16px}
+.about-copy p{color:var(--muted);margin-bottom:16px}
+.tick-list{list-style:none;margin:20px 0 28px}
+.tick-list li{padding:8px 0 8px 34px;position:relative;border-bottom:1px solid #eee0c4}
+.tick-list li::before{content:"✦";position:absolute;left:2px;color:var(--gold)}
+.gallery{background:var(--cream-2)}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gal-grid figure{border-radius:16px;overflow:hidden;position:relative}
+.gal-grid img{width:100%;height:280px;object-fit:cover;transition:.4s}
+.gal-grid figure:hover img{transform:scale(1.06)}
+.gal-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;color:#fff;font-size:.88rem;letter-spacing:.05em;background:linear-gradient(transparent,rgba(6,32,23,.78))}
+.google{background:var(--white)}
+.g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.g-card{border:1px solid #eee0c4;border-top:4px solid var(--gold);border-radius:16px;padding:28px 24px;background:var(--cream)}
+.g-card h3{font-size:1.18rem;margin-bottom:10px}
+.g-card p{color:var(--muted);font-size:.95rem}
+.visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:stretch}
+.visit-card{background:var(--emerald);color:#fff;border-radius:22px;padding:40px 36px}
+.visit-card h2{color:#fff;font-size:2rem;margin:10px 0 18px}
+.visit-row{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid rgba(232,213,168,.28)}
+.visit-row:last-of-type{border-bottom:none}
+.visit-row .k{min-width:104px;color:var(--gold-soft);letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;font-weight:600;padding-top:4px}
+.visit-img{border-radius:22px;overflow:hidden;min-height:340px}
+.visit-img img{width:100%;height:100%;object-fit:cover}
+footer{background:#072a1f;color:#cfe0d3;padding:52px 0 110px;text-align:center}
+footer .logo{color:#fff}
+footer p{font-size:.9rem;margin-top:14px}
+footer .fine{font-size:.8rem;color:#8fae9b;max-width:640px;margin:18px auto 0}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;background:#1faa55;color:#fff;border-radius:999px;padding:15px 24px;font-weight:600;box-shadow:0 14px 32px rgba(0,0,0,.3);display:flex;align-items:center;gap:9px}
+.wa-float:hover{background:#178a44}
+@media(max-width:900px){
+  .nav-links{display:none}
+  .hero-grid,.about-grid,.visit-grid{grid-template-columns:1fr}
+  .hero-img img{height:420px}
+  .svc-grid,.g-grid{grid-template-columns:1fr 1fr}
+  .gal-grid{grid-template-columns:1fr 1fr}
+  .price-grid{grid-template-columns:1fr}
+  section{padding:60px 0}
+}
+@media(max-width:560px){
+  .svc-grid,.g-grid,.gal-grid{grid-template-columns:1fr}
+  .hero-grid{padding:52px 0 60px}
+  .hero-img img{height:360px}
+  .gal-grid img{height:240px}
+  .btn{padding:12px 22px}
+  .wa-float{right:14px;bottom:14px;padding:13px 19px}
+}
+</style>
+</head>
+<body>
+
+<div class="sample-banner">✦ <b>Sample design</b> — a preview website made for Zainab Ladies Saloon, Ajman ✦</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Zainab <span>Ladies Saloon</span><small>Al Rashidiya 3 · Ajman</small></a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#prices">Prices</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <a class="btn btn-gold" href="https://wa.me/971556399912" target="_blank" rel="noopener">Book Now</a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Ladies Salon · Al Rashidiya 3, Ajman</p>
+      <h1>Look beautiful, feel <em>confident</em> — every day</h1>
+      <p class="lead">Hair, skin, nails and bridal care in the heart of Rashidiya, near Ajman One Towers. Honest prices, gentle hands, and a calm space made only for ladies.</p>
+      <div class="hero-cta">
+        <a class="btn btn-wa" href="https://wa.me/971556399912" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-outline" href="tel:+971556399912">Call 055 639 9912</a>
+      </div>
+      <ul class="hero-facts">
+        <li>Open daily · 11am – 11pm</li>
+        <li>Hair · Skin · Nails · Bridal</li>
+        <li>Near Ajman One Towers</li>
+      </ul>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=1200&q=80&auto=format&fit=crop" alt="Hair styling and blow-dry at a ladies salon">
+    </div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Our Services</p>
+      <h2>Everything you need, under one roof</h2>
+      <p>From an everyday haircut to your bridal day — every service is done with care, in a ladies-only space.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="svc-grid">
+      <div class="svc"><div class="icon">✂</div><h3>Haircut &amp; Styling</h3><p>Haircuts and blow-dry styling for every hair type and every occasion.</p></div>
+      <div class="svc"><div class="icon">✦</div><h3>Hair Colour &amp; Highlights</h3><p>Full colour and highlights to refresh your look, from soft tones to a bold change.</p></div>
+      <div class="svc"><div class="icon">❋</div><h3>Protein Treatment</h3><p>Smoothing protein treatment for softer, shinier, easier-to-manage hair.</p></div>
+      <div class="svc"><div class="icon">☼</div><h3>Facial</h3><p>A relaxing facial to cleanse, refresh and bring back your natural glow.</p></div>
+      <div class="svc"><div class="icon">✿</div><h3>Manicure &amp; Pedicure</h3><p>Neat, polished nails for hands and feet, finished with your choice of colour.</p></div>
+      <div class="svc"><div class="icon">♡</div><h3>Waxing &amp; Threading</h3><p>Gentle waxing and precise eyebrow threading for smooth, clean results.</p></div>
+      <div class="svc"><div class="icon">❀</div><h3>Moroccan Bath</h3><p>A traditional Moroccan bath ritual to deeply cleanse and soften the skin.</p></div>
+      <div class="svc"><div class="icon">✧</div><h3>Henna</h3><p>Beautiful henna designs for Eid, weddings and special celebrations.</p></div>
+      <div class="svc"><div class="icon">♛</div><h3>Bridal</h3><p>Bridal hair and beauty preparation so you shine on your most special day.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="prices" id="prices">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Price List</p>
+      <h2>Honest prices, no surprises</h2>
+      <p>Our most-loved services and packages. Message us on WhatsApp to book your slot.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="price-grid">
+      <div class="price-row"><span class="name">Eyebrow + Upper Lip</span><span class="dots"></span><span class="amt">AED 15</span></div>
+      <div class="price-row"><span class="name">Manicure + Colour</span><span class="dots"></span><span class="amt">AED 25</span></div>
+      <div class="price-row"><span class="name">Pedicure + Colour</span><span class="dots"></span><span class="amt">AED 35</span></div>
+      <div class="price-row"><span class="name">Blow-Dry</span><span class="dots"></span><span class="amt">AED 45</span></div>
+      <div class="price-row"><span class="name">Haircut + Blow-Dry</span><span class="dots"></span><span class="amt">AED 55</span></div>
+      <div class="price-row"><span class="name">Facial</span><span class="dots"></span><span class="amt">AED 55</span></div>
+      <div class="price-row"><span class="name">Full Wax Package</span><span class="dots"></span><span class="amt">AED 55</span></div>
+      <div class="price-row"><span class="name">Protein Treatment (shoulder-length)</span><span class="dots"></span><span class="amt">AED 155</span></div>
+    </div>
+    <p class="price-note">Prices from salon offers — please confirm when booking. More services and packages available in salon.</p>
+    <div class="price-cta">
+      <a class="btn btn-wa" href="https://wa.me/971556399912" target="_blank" rel="noopener">Book on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=1200&q=80&auto=format&fit=crop" alt="Bright and calm ladies salon interior">
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow">About Us</p>
+      <h2>Your neighbourhood salon in Rashidiya</h2>
+      <p>Zainab Ladies Saloon is in Al Rashidiya 3, Ajman, near Ajman One Towers, opposite Bukhari Restaurant Al Sawan. We are open every day from 11am to 11pm, so your beauty time fits around your day — not the other way around.</p>
+      <ul class="tick-list">
+        <li>Ladies-only salon in Al Rashidiya 3, Ajman</li>
+        <li>Open daily, 11am – 11pm</li>
+        <li>Hair, skin, nails, henna and bridal services in one place</li>
+        <li>Clear package prices, confirmed before we start</li>
+        <li>Easy booking by phone or WhatsApp</li>
+      </ul>
+      <a class="btn btn-gold" href="#visit">Plan Your Visit</a>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Gallery</p>
+      <h2>A little inspiration</h2>
+      <p>Sample gallery — the final website will use the salon's own photos.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="gal-grid">
+      <figure><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=900&q=80&auto=format&fit=crop" alt="Hair wash and care at the salon"><figcaption>Hair Care</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=900&q=80&auto=format&fit=crop" alt="Rich hair colour and shine"><figcaption>Hair Colour</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=900&q=80&auto=format&fit=crop" alt="Fresh manicure with pink nail colour"><figcaption>Manicure</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=900&q=80&auto=format&fit=crop" alt="Nail care and polish application"><figcaption>Nail Care</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=900&q=80&auto=format&fit=crop" alt="Relaxing facial treatment"><figcaption>Facial</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=900&q=80&auto=format&fit=crop" alt="Eyebrow threading and shaping"><figcaption>Threading</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=900&q=80&auto=format&fit=crop" alt="Moroccan bath and spa relaxation"><figcaption>Moroccan Bath</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=900&q=80&auto=format&fit=crop" alt="Henna and traditional bridal look"><figcaption>Henna &amp; Bridal</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="google" id="google">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Grow With Google</p>
+      <h2>What a full website + Google profile can do</h2>
+      <p>Right now, ladies searching Google for a salon in Rashidiya find other salons first — nearby competitors have hundreds of Google reviews, while this salon has no website for customers to open. Here is what changes with a complete setup:</p>
+      <div class="divider"></div>
+    </div>
+    <div class="g-grid">
+      <div class="g-card"><h3>Be found on Google</h3><p>Appear when ladies nearby search “ladies salon near me” in Rashidiya and Ajman — with your services, prices, photos and opening hours in one place.</p></div>
+      <div class="g-card"><h3>More calls &amp; bookings</h3><p>One tap to call or message on WhatsApp from Google and from your website, so interested customers book instead of scrolling past.</p></div>
+      <div class="g-card"><h3>Trust through reviews</h3><p>A complete Google profile makes it easy for happy customers to leave reviews — the proof new customers look for before choosing a salon.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap visit-grid">
+    <div class="visit-card">
+      <p class="eyebrow">Visit Us</p>
+      <h2>We would love to see you</h2>
+      <div class="visit-row"><span class="k">Salon</span><span>Zainab Ladies Saloon</span></div>
+      <div class="visit-row"><span class="k">Area</span><span>Al Rashidiya 3, Ajman — near Ajman One Towers, opposite Bukhari Restaurant Al Sawan</span></div>
+      <div class="visit-row"><span class="k">Hours</span><span>Open daily · 11am – 11pm</span></div>
+      <div class="visit-row"><span class="k">Phone</span><span><a href="tel:+971556399912">+971 55 639 9912</a></span></div>
+      <div class="visit-row"><span class="k">Instagram</span><span><a href="https://www.instagram.com/zainabladiessaloon" target="_blank" rel="noopener">@zainabladiessaloon</a></span></div>
+      <div style="margin-top:26px;display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn btn-wa" href="https://wa.me/971556399912" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-outline" href="tel:+971556399912">Call the Salon</a>
+      </div>
+    </div>
+    <div class="visit-img">
+      <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1200&q=80&auto=format&fit=crop" alt="Bridal makeup being applied">
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top">Zainab <span>Ladies Saloon</span></a>
+    <p>Al Rashidiya 3, Ajman · Open daily 11am – 11pm · <a href="tel:+971556399912">+971 55 639 9912</a></p>
+    <p class="fine">Sample design preview. Gallery images are design samples — the final website will use the salon's own photos. Prices shown are from salon offers; please confirm when booking.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/971556399912" target="_blank" rel="noopener" aria-label="Book on WhatsApp">💬 Book on WhatsApp</a>
+
+</body>
+</html>
