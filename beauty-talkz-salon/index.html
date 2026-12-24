@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Talkz Salon — Hair Salon in Al Nahda 2 &amp; Al Qusais, Dubai</title>
+<meta name="description" content="Beauty Talkz Salon in Dubai: keratin, rebonding, hair botox, colour, highlights and extensions in Al Nahda 2 and Al Qusais. Hair transformation AED 199, any hair length.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --wine:#4a0e1c; --wine2:#6d1229; --wine3:#8a1c38;
+    --rose:#d99a82; --rose2:#e8b4a0; --blush:#f7e3da;
+    --ivory:#fff8f2; --cream:#fdf1e7; --ink:#2b171c; --muted:#7a5a61;
+    --white:#ffffff; --shadow:0 18px 45px rgba(74,14,28,.16);
+    --radius:22px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Manrope',sans-serif;color:var(--ink);background:var(--ivory);line-height:1.65}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .wrap{width:min(1160px,92%);margin:0 auto}
+  h1,h2,h3{font-family:'Fraunces',serif;line-height:1.15;color:var(--wine)}
+  .eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--wine3)}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.6rem;border-radius:999px;font-weight:800;font-size:.95rem;transition:transform .2s ease,box-shadow .2s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:#1faa55;color:#fff;box-shadow:0 10px 24px rgba(31,170,85,.35)}
+  .btn-call{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.75)}
+  .btn-wine{background:linear-gradient(135deg,var(--wine2),var(--wine3));color:#fff;box-shadow:0 10px 24px rgba(109,18,41,.35)}
+  .btn-outline{background:transparent;color:var(--wine2);border:2px solid var(--rose)}
+
+  .sample-banner{background:var(--wine);color:var(--blush);text-align:center;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.5rem 1rem}
+  .sample-banner span{color:var(--rose2)}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(255,248,242,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--blush)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0;gap:1rem}
+  .logo{font-family:'Fraunces',serif;font-size:1.45rem;font-weight:700;color:var(--wine)}
+  .logo em{font-style:italic;color:var(--wine3)}
+  .logo small{display:block;font-family:'Manrope',sans-serif;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);font-weight:800}
+  .nav-links{display:flex;gap:1.6rem;font-weight:700;font-size:.92rem;color:var(--wine2)}
+  .nav-links a:hover{color:var(--wine3)}
+  .nav .btn{padding:.6rem 1.2rem;font-size:.88rem}
+
+  .hero{background:radial-gradient(900px 500px at 85% -10%,#a52a4a 0%,transparent 55%),linear-gradient(150deg,var(--wine) 0%,var(--wine2) 60%,#7d1832 100%);color:#fff;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:4.2rem 0 4.6rem}
+  .hero .eyebrow{color:var(--rose2)}
+  .hero h1{color:#fff;font-size:clamp(2.4rem,5.2vw,3.9rem);font-weight:700;margin:.7rem 0 1rem}
+  .hero h1 em{font-style:italic;color:var(--rose2)}
+  .hero p.lead{font-size:1.08rem;color:#f3d9d2;max-width:34rem}
+  .offer-pill{display:inline-flex;align-items:center;gap:.6rem;background:rgba(255,255,255,.12);border:1px solid rgba(232,180,160,.65);color:#fff;border-radius:999px;padding:.55rem 1.15rem;font-weight:800;margin:1.4rem 0 .4rem}
+  .offer-pill b{color:var(--rose2);font-size:1.15rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.5rem}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.8rem}
+  .hero-facts li{list-style:none;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.4rem .95rem;font-size:.85rem;font-weight:700;color:#f7e3da}
+  .hero-img{position:relative}
+  .hero-img img{width:100%;height:560px;object-fit:cover;object-position:top;border-radius:280px 280px var(--radius) var(--radius);border:6px solid rgba(232,180,160,.55);box-shadow:var(--shadow)}
+  .hero-card{position:absolute;left:-1.4rem;bottom:2rem;background:#fff;color:var(--ink);border-radius:18px;padding:1rem 1.3rem;box-shadow:var(--shadow);max-width:15.5rem}
+  .hero-card b{font-family:'Fraunces',serif;color:var(--wine2);font-size:1.5rem;display:block;line-height:1.1}
+  .hero-card span{font-size:.85rem;color:var(--muted);font-weight:700}
+
+  section{padding:4.4rem 0}
+  .section-head{max-width:44rem;margin:0 auto 2.6rem;text-align:center}
+  .section-head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin:.6rem 0 .7rem}
+  .section-head p{color:var(--muted)}
+
+  .offers{background:linear-gradient(135deg,var(--cream),var(--blush))}
+  .offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+  .offer-card{background:#fff;border-radius:var(--radius);padding:2.2rem;box-shadow:var(--shadow);border-top:6px solid var(--rose);position:relative;overflow:hidden}
+  .offer-card.featured{background:linear-gradient(150deg,var(--wine2),var(--wine));color:#fff;border-top-color:var(--rose2)}
+  .offer-card.featured h3{color:#fff}
+  .offer-card .price{font-family:'Fraunces',serif;font-size:2.9rem;font-weight:700;color:var(--wine2);line-height:1}
+  .offer-card.featured .price{color:var(--rose2)}
+  .offer-card h3{font-size:1.45rem;margin:.7rem 0 .5rem}
+  .offer-card p{color:var(--muted)}
+  .offer-card.featured p{color:#f3d9d2}
+  .offer-card .btn{margin-top:1.3rem}
+  .small-print{text-align:center;color:var(--muted);font-size:.85rem;margin-top:1.4rem}
+
+  .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+  .service{background:#fff;border-radius:var(--radius);padding:1.7rem 1.5rem;box-shadow:0 10px 28px rgba(74,14,28,.08);border:1px solid var(--blush);transition:transform .2s ease}
+  .service:hover{transform:translateY(-4px)}
+  .service .icon{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,var(--blush),var(--rose2));display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:1rem}
+  .service h3{font-size:1.2rem;margin-bottom:.45rem}
+  .service p{color:var(--muted);font-size:.94rem}
+  .service.wide{grid-column:span 2;background:linear-gradient(135deg,var(--wine2),var(--wine3));color:#fff}
+  .service.wide h3{color:#fff}
+  .service.wide p{color:#f3d9d2}
+
+  .about{background:#fff}
+  .about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:3rem;align-items:center}
+  .about-img img{width:100%;height:480px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+  .about h2{font-size:clamp(1.9rem,3.4vw,2.5rem);margin:.6rem 0 1rem}
+  .about p{color:var(--muted);margin-bottom:1rem}
+  .about-list{list-style:none;margin:1.2rem 0 1.6rem;display:grid;gap:.7rem}
+  .about-list li{padding-left:1.9rem;position:relative;font-weight:700;color:var(--wine2)}
+  .about-list li::before{content:"✦";position:absolute;left:0;color:var(--rose)}
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+  .gallery-grid figure{border-radius:18px;overflow:hidden;position:relative;box-shadow:0 10px 26px rgba(74,14,28,.12)}
+  .gallery-grid img{width:100%;height:280px;object-fit:cover;object-position:top;transition:transform .35s ease}
+  .gallery-grid figure:hover img{transform:scale(1.05)}
+  .gallery-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1rem .8rem;background:linear-gradient(transparent,rgba(43,10,18,.82));color:#fff;font-weight:800;font-size:.92rem}
+
+  .google{background:linear-gradient(150deg,var(--wine),var(--wine2));color:#fff}
+  .google .section-head h2{color:#fff}
+  .google .section-head p{color:#f3d9d2}
+  .google .eyebrow{color:var(--rose2)}
+  .google-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+  .google-card{background:rgba(255,255,255,.08);border:1px solid rgba(232,180,160,.4);border-radius:var(--radius);padding:1.7rem 1.5rem}
+  .google-card .num{font-family:'Fraunces',serif;font-size:1.9rem;color:var(--rose2);font-weight:700}
+  .google-card h3{color:#fff;font-size:1.15rem;margin:.5rem 0 .45rem}
+  .google-card p{color:#f3d9d2;font-size:.94rem}
+
+  .branches-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+  .branch-cards{display:grid;gap:1.3rem}
+  .branch{background:#fff;border-radius:var(--radius);padding:1.8rem;box-shadow:0 10px 28px rgba(74,14,28,.09);border-left:6px solid var(--wine3)}
+  .branch h3{font-size:1.35rem;margin-bottom:.35rem}
+  .branch p{color:var(--muted)}
+  .branch .area{font-weight:800;color:var(--wine3);letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
+  .branches-img img{width:100%;height:460px;object-fit:cover;object-position:top;border-radius:280px 280px var(--radius) var(--radius);border:6px solid var(--blush);box-shadow:var(--shadow)}
+  .book-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem}
+
+  footer{background:var(--wine);color:#e9c9bf;padding:2.6rem 0 2.2rem;text-align:center}
+  footer .logo{color:#fff}
+  footer .logo em{color:var(--rose2)}
+  footer p{font-size:.9rem;margin-top:.7rem}
+  footer .fine{font-size:.8rem;color:#c99a92;max-width:40rem;margin:.9rem auto 0}
+
+  .wa-float{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:60px;height:60px;border-radius:50%;background:#1faa55;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(31,170,85,.45);transition:transform .2s ease}
+  .wa-float:hover{transform:scale(1.08)}
+  .wa-float svg{width:30px;height:30px;fill:#fff}
+
+  @media (max-width:900px){
+    .hero-grid,.about-grid,.branches-grid{grid-template-columns:1fr;gap:2.2rem}
+    .hero-img img{height:440px}
+    .hero-card{left:1rem}
+    .services-grid{grid-template-columns:repeat(2,1fr)}
+    .google-grid{grid-template-columns:repeat(2,1fr)}
+    .gallery-grid{grid-template-columns:repeat(2,1fr)}
+    .offer-grid{grid-template-columns:1fr}
+    .nav-links{display:none}
+  }
+  @media (max-width:540px){
+    section{padding:3.2rem 0}
+    .hero-grid{padding:3rem 0 3.4rem}
+    .hero-img img{height:380px}
+    .services-grid,.google-grid{grid-template-columns:1fr}
+    .service.wide{grid-column:span 1}
+    .gallery-grid img{height:220px}
+    .about-img img,.branches-img img{height:360px}
+    .btn{width:100%;justify-content:center}
+    .nav .btn{width:auto}
+  }
+</style>
+</head>
+<body>
+
+<div class="sample-banner">Sample design <span>— preview website for Beauty Talkz Salon</span></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Beauty <em>Talkz</em><small>Salon · Dubai</small></a>
+    <nav class="nav-links">
+      <a href="#offers">Offers</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#branches">Branches</a>
+    </nav>
+    <a class="btn btn-wine" href="https://wa.me/971522441167" target="_blank" rel="noopener">Book Now</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Hair Salon · Al Nahda 2 &amp; Al Qusais, Dubai</p>
+        <h1>Your hair transformation <em>starts here</em></h1>
+        <p class="lead">Keratin, rebonding, hair botox, colour and extensions — Beauty Talkz is Dubai's hair-focused salon, now at two branches in Al Nahda 2 and Al Qusais.</p>
+        <div class="offer-pill">Hair transformation <b>AED 199</b> · any hair length</div>
+        <div class="hero-cta">
+          <a class="btn btn-wa" href="https://wa.me/971522441167" target="_blank" rel="noopener">Book on WhatsApp</a>
+          <a class="btn btn-call" href="tel:+971522441167">Call 052 244 1167</a>
+        </div>
+        <ul class="hero-facts">
+          <li>Two Dubai branches</li>
+          <li>Keratin &amp; rebonding</li>
+          <li>Colour &amp; highlights</li>
+          <li>Extensions</li>
+        </ul>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=1200&q=80&auto=format&fit=crop" alt="Long glossy coloured hair after a salon transformation">
+        <div class="hero-card">
+          <b>AED 199</b>
+          <span>Hair transformation, any hair length</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OFFERS -->
+  <section class="offers" id="offers">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Salon Offers</p>
+        <h2>Two offers ladies love</h2>
+        <p>Clear prices, no surprises. Message us on WhatsApp to book your appointment at either branch.</p>
+      </div>
+      <div class="offer-grid">
+        <article class="offer-card featured">
+          <div class="price">AED 199</div>
+          <h3>Hair Transformation — Any Hair Length</h3>
+          <p>Long hair, short hair, one price. Refresh your look with a full hair transformation at Beauty Talkz.</p>
+          <a class="btn btn-wa" href="https://wa.me/971522441167" target="_blank" rel="noopener">Book This Offer</a>
+        </article>
+        <article class="offer-card">
+          <div class="price">AED 99</div>
+          <h3>Any 4 Services</h3>
+          <p>Choose any 4 services from our list of 50 and pay one simple price. Perfect for a full pamper day.</p>
+          <a class="btn btn-wine" href="https://wa.me/971522441167" target="_blank" rel="noopener">Book This Offer</a>
+        </article>
+      </div>
+      <p class="small-print">Prices from salon offers — please confirm your service and price when booking.</p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Our Services</p>
+        <h2>Hair first, beauty complete</h2>
+        <p>From smoothing treatments to a fresh colour, every service is done with care for your hair's health and shine.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service wide">
+          <div class="icon">✨</div>
+          <h3>Keratin Treatment</h3>
+          <p>Smooth, shiny, frizz-free hair that is easy to manage every day. Our signature smoothing service for Dubai's humidity.</p>
+        </article>
+        <article class="service">
+          <div class="icon">💇‍♀️</div>
+          <h3>Rebonding</h3>
+          <p>Straight, sleek and polished hair with a clean finish that lasts.</p>
+        </article>
+        <article class="service">
+          <div class="icon">🌸</div>
+          <h3>Hair Botox</h3>
+          <p>A deep repair treatment that brings back softness, strength and shine.</p>
+        </article>
+        <article class="service">
+          <div class="icon">🎨</div>
+          <h3>Colour &amp; Highlights</h3>
+          <p>Full colour, highlights and tone refresh — from natural shades to a bold new look.</p>
+        </article>
+        <article class="service">
+          <div class="icon">💁‍♀️</div>
+          <h3>Hair Extensions</h3>
+          <p>Add length and volume for everyday glamour or a special occasion.</p>
+        </article>
+        <article class="service">
+          <div class="icon">🧖‍♀️</div>
+          <h3>Facial</h3>
+          <p>Glow care for your skin, paired with your hair appointment.</p>
+        </article>
+        <article class="service">
+          <div class="icon">💅</div>
+          <h3>Nails</h3>
+          <p>Nail care and colour to finish your look from head to toe.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=1200&q=80&auto=format&fit=crop" alt="Woman with soft wavy styled hair smiling">
+      </div>
+      <div>
+        <p class="eyebrow">About Beauty Talkz</p>
+        <h2>A hair-focused salon, close to you in Dubai</h2>
+        <p>Beauty Talkz Salon serves ladies from two Dubai branches — Al Nahda 2, behind Zulekha Hospital, and Al Qusais on Damascus Road. Hair is our speciality: keratin, rebonding, hair botox, colour, highlights and extensions, with facials and nails to complete your visit.</p>
+        <p>Booking is simple. Call us or message on WhatsApp, tell us your service and preferred branch, and we will confirm your appointment.</p>
+        <ul class="about-list">
+          <li>Two branches: Al Nahda 2 &amp; Al Qusais</li>
+          <li>Hair transformation AED 199, any hair length</li>
+          <li>Any 4 services for AED 99</li>
+          <li>Easy booking by phone or WhatsApp</li>
+        </ul>
+        <a class="btn btn-wine" href="https://wa.me/971522441167" target="_blank" rel="noopener">Book Your Appointment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Gallery</p>
+        <h2>Looks we love</h2>
+        <p>Sample gallery — the final website will carry real photos from our salon and our clients' transformations.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=900&q=80&auto=format&fit=crop" alt="Long smooth straight hair with a glossy finish">
+          <figcaption>Smooth &amp; Shiny</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=900&q=80&auto=format&fit=crop" alt="Woman with soft wavy coloured hair">
+          <figcaption>Colour Glow</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=900&q=80&auto=format&fit=crop" alt="Stylist curling a client's hair in the salon">
+          <figcaption>Styling in Salon</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=900&q=80&auto=format&fit=crop" alt="Client enjoying a hair wash at the salon basin">
+          <figcaption>Hair Wash &amp; Care</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1523263685509-57c1d050d19b?w=900&q=80&auto=format&fit=crop" alt="Bride with elegant styled hair and makeup">
+          <figcaption>Bridal Finish</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=900&q=80&auto=format&fit=crop" alt="Hands with a neat manicure resting on a soft towel">
+          <figcaption>Manicure Care</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=900&q=80&auto=format&fit=crop" alt="Hand showing grey and silver nail colour">
+          <figcaption>Nail Colour</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=900&q=80&auto=format&fit=crop" alt="Makeup palette and brushes ready for a beauty finish">
+          <figcaption>Beauty Finish</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOOGLE PROFILE OPPORTUNITIES -->
+  <section class="google">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Grow With Google</p>
+        <h2>What a complete website + Google profile setup can do</h2>
+        <p>Most ladies find a salon on Google first. With the right setup, every search and every tap can bring them to Beauty Talkz.</p>
+      </div>
+      <div class="google-grid">
+        <article class="google-card">
+          <div class="num">01</div>
+          <h3>Your Website Button, Your Page</h3>
+          <p>When a customer taps "Website" on your Google profile, she should land on your own beautiful page — with your offers, services and booking button.</p>
+        </article>
+        <article class="google-card">
+          <div class="num">02</div>
+          <h3>Found in "Near Me" Searches</h3>
+          <p>Appear when ladies search "keratin salon near me" or "ladies salon Al Nahda" and "salon Al Qusais" — for both of your branches.</p>
+        </article>
+        <article class="google-card">
+          <div class="num">03</div>
+          <h3>More Calls &amp; Bookings</h3>
+          <p>One-tap call and WhatsApp buttons on your profile and website turn searches into confirmed appointments.</p>
+        </article>
+        <article class="google-card">
+          <div class="num">04</div>
+          <h3>Trust From Happy Clients</h3>
+          <p>Fresh photos, clear offers and kind words from happy clients help new ladies choose Beauty Talkz with confidence.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANCHES -->
+  <section id="branches">
+    <div class="wrap branches-grid">
+      <div>
+        <p class="eyebrow">Visit Us</p>
+        <h2 style="font-size:clamp(1.9rem,3.4vw,2.5rem);margin:.6rem 0 1.6rem">Two branches in Dubai</h2>
+        <div class="branch-cards">
+          <article class="branch">
+            <p class="area">Branch 1</p>
+            <h3>Al Nahda 2</h3>
+            <p>Behind Zulekha Hospital, Al Nahda 2, Dubai.</p>
+          </article>
+          <article class="branch">
+            <p class="area">Branch 2</p>
+            <h3>Al Qusais</h3>
+            <p>Damascus Road, Al Qusais (Al Twar side), Dubai.</p>
+          </article>
+        </div>
+        <div class="book-cta">
+          <a class="btn btn-wa" href="https://wa.me/971522441167" target="_blank" rel="noopener">Book on WhatsApp</a>
+          <a class="btn btn-outline" href="tel:+971522441167">Call 052 244 1167</a>
+          <a class="btn btn-outline" href="tel:+97144226867">Call 04 422 6867</a>
+        </div>
+        <p class="small-print" style="text-align:left">Tell us your preferred branch when you book. The final website can add a map link for each branch.</p>
+      </div>
+      <div class="branches-img">
+        <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=1200&q=80&auto=format&fit=crop" alt="Woman with soft blonde waves smiling outdoors">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top">Beauty <em>Talkz</em></a>
+    <p>Al Nahda 2 &amp; Al Qusais, Dubai · Call or WhatsApp 052 244 1167</p>
+    <p class="fine">Sample design preview. Gallery images are design samples — the final website will use real photos of the salon, its team and its work. Offers shown are from the salon's own promotions; please confirm when booking.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/971522441167" target="_blank" rel="noopener" aria-label="Book on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.6 28l6.6-1.7c1.5.8 3.1 1.2 4.8 1.2 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm0 21.7c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3c-.9-1.4-1.3-3-1.3-4.7C7.6 10.6 11.4 6.9 16 6.9s8.4 3.8 8.4 8.4-3.8 9.4-8.4 9.4zm4.6-6.3c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1-2.3-1.1-3.8-2.4-4.7-4-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9 1.1 2.2 2.6 3.9 4.6 5.1 1.7 1 2.3 1.1 3.1 1 .5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg>
+</a>
+
+</body>
+</html>
