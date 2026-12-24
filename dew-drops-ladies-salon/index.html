@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dew Drops Ladies Salon — Ladies Salon in Muweilah, Sharjah</title>
+<meta name="description" content="Dew Drops Ladies Salon in Muweilah, Sharjah. Facial, manicure, pedicure, hair spa, haircut, keratin, waxing and threading. Beauty packages from AED 99. Book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#0b5563; --teal-deep:#073b45; --aqua:#2aa7b8; --aqua-soft:#e3f4f6;
+    --coral:#ff7a5c; --coral-deep:#e85a3c; --peach:#ffe9df; --ink:#17323a;
+    --muted:#5b737b; --white:#ffffff; --line:#d7e8eb;
+    --radius:22px; --shadow:0 18px 45px rgba(7,59,69,.14);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Outfit',sans-serif;color:var(--ink);background:var(--white);line-height:1.65;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  h1,h2,h3{font-family:'Marcellus',serif;font-weight:400;line-height:1.18;color:var(--teal-deep)}
+  .eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;font-weight:600;color:var(--coral-deep)}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:14px 28px;border-radius:999px;font-weight:600;font-size:.98rem;transition:transform .2s ease,box-shadow .2s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:#22b45e;color:#fff;box-shadow:0 12px 26px rgba(34,180,94,.35)}
+  .btn-call{background:var(--white);color:var(--teal-deep);border:2px solid var(--teal)}
+  .btn-coral{background:var(--coral);color:#fff;box-shadow:0 12px 26px rgba(255,122,92,.35)}
+
+  .sample-banner{background:var(--teal-deep);color:#cfeef2;text-align:center;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:9px 16px}
+  .sample-banner strong{color:#fff}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 0}
+  .logo{font-family:'Marcellus',serif;font-size:1.35rem;color:var(--teal-deep);display:flex;align-items:center;gap:10px}
+  .logo .drop{width:34px;height:34px;border-radius:50% 50% 50% 4px;transform:rotate(45deg);background:linear-gradient(135deg,var(--aqua),var(--teal));display:inline-block;flex:none}
+  .logo small{display:block;font-family:'Outfit',sans-serif;font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+  .nav-links{display:flex;gap:28px;font-weight:500;font-size:.95rem}
+  .nav-links a:hover{color:var(--coral-deep)}
+  .nav .btn{padding:10px 22px;font-size:.9rem}
+
+  .hero{background:linear-gradient(160deg,var(--aqua-soft) 0%,#f4fbfb 55%,var(--peach) 130%);position:relative;overflow:hidden}
+  .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(42,167,184,.14)}
+  .hero::before{width:420px;height:420px;top:-190px;right:-120px}
+  .hero::after{width:260px;height:260px;bottom:-130px;left:-80px;background:rgba(255,122,92,.13)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;padding:72px 0 84px;position:relative;z-index:1}
+  .hero h1{font-size:clamp(2.4rem,5.2vw,3.7rem);margin:14px 0 18px}
+  .hero h1 em{font-style:normal;color:var(--aqua)}
+  .hero p.lead{font-size:1.12rem;color:var(--muted);max-width:520px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 26px}
+  .pills{display:flex;flex-wrap:wrap;gap:10px}
+  .pill{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:8px 17px;font-size:.88rem;font-weight:500;color:var(--teal-deep)}
+  .pill b{color:var(--coral-deep)}
+  .hero-img{position:relative}
+  .hero-img img{width:100%;height:560px;object-fit:cover;border-radius:280px 280px var(--radius) var(--radius);box-shadow:var(--shadow)}
+  .hero-card{position:absolute;left:-26px;bottom:34px;background:var(--white);border-radius:18px;box-shadow:var(--shadow);padding:16px 22px}
+  .hero-card .big{font-family:'Marcellus',serif;font-size:1.5rem;color:var(--teal-deep)}
+  .hero-card .small{font-size:.82rem;color:var(--muted)}
+
+  section{padding:84px 0}
+  .sec-head{text-align:center;max-width:640px;margin:0 auto 50px}
+  .sec-head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin:12px 0 12px}
+  .sec-head p{color:var(--muted)}
+
+  .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .service{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:30px 24px;text-align:center;transition:transform .2s ease,box-shadow .2s ease}
+  .service:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .service .icon{width:58px;height:58px;margin:0 auto 16px;border-radius:50%;background:var(--aqua-soft);display:flex;align-items:center;justify-content:center;font-size:1.45rem}
+  .service h3{font-size:1.12rem;margin-bottom:8px}
+  .service p{font-size:.9rem;color:var(--muted)}
+
+  .happy{background:linear-gradient(90deg,var(--coral),#ff9a5c);color:#fff;text-align:center;padding:26px 22px}
+  .happy .wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 26px}
+  .happy .big{font-family:'Marcellus',serif;font-size:1.55rem}
+  .happy a{background:#fff;color:var(--coral-deep);font-weight:700;border-radius:999px;padding:10px 24px}
+
+  .prices{background:linear-gradient(180deg,#f4fbfb,var(--aqua-soft))}
+  .pack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:34px}
+  .pack{background:var(--white);border-radius:var(--radius);padding:36px 28px;text-align:center;border:1px solid var(--line);position:relative}
+  .pack.featured{border:2px solid var(--coral);box-shadow:var(--shadow)}
+  .pack .tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--coral);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:5px 16px;white-space:nowrap}
+  .pack h3{font-size:1.2rem;margin-bottom:6px}
+  .pack .amount{font-family:'Marcellus',serif;font-size:2.5rem;color:var(--teal)}
+  .pack .amount small{font-size:1rem;color:var(--muted)}
+  .pack p{color:var(--muted);font-size:.93rem;margin:8px 0 20px}
+  .menu{background:var(--white);border-radius:var(--radius);border:1px solid var(--line);padding:38px 40px;max-width:780px;margin:0 auto}
+  .menu h3{text-align:center;font-size:1.35rem;margin-bottom:24px}
+  .menu-row{display:flex;align-items:baseline;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line)}
+  .menu-row:last-of-type{border-bottom:none}
+  .menu-row .name{font-weight:500}
+  .menu-row .dots{flex:1;border-bottom:2px dotted #bcd9de;transform:translateY(-4px)}
+  .menu-row .price{font-weight:700;color:var(--teal);white-space:nowrap}
+  .fineprint{text-align:center;color:var(--muted);font-size:.85rem;margin-top:20px}
+
+  .about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:54px;align-items:center}
+  .about-grid img{width:100%;height:500px;object-fit:cover;border-radius:var(--radius) 180px var(--radius) var(--radius);box-shadow:var(--shadow)}
+  .about-grid h2{font-size:clamp(1.9rem,3.4vw,2.5rem);margin:12px 0 16px}
+  .about-grid p{color:var(--muted);margin-bottom:16px}
+  .ticks{list-style:none;margin:20px 0 28px}
+  .ticks li{padding:7px 0 7px 34px;position:relative;font-weight:500}
+  .ticks li::before{content:"✓";position:absolute;left:0;top:6px;width:23px;height:23px;border-radius:50%;background:var(--aqua-soft);color:var(--teal);font-size:.8rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .gallery-grid figure{position:relative;border-radius:18px;overflow:hidden}
+  .gallery-grid img{width:100%;height:250px;object-fit:cover;transition:transform .35s ease}
+  .gallery-grid figure:hover img{transform:scale(1.06)}
+  .gallery-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 18px 14px;color:#fff;font-weight:600;font-size:.92rem;background:linear-gradient(transparent,rgba(7,59,69,.78))}
+
+  .google{background:var(--teal-deep);color:#d9f0f3}
+  .google h2{color:#fff}
+  .google .sec-head p{color:#a9cdd3}
+  .g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .g-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:32px 28px}
+  .g-card .icon{font-size:1.7rem;margin-bottom:14px}
+  .g-card h3{color:#fff;font-size:1.18rem;margin-bottom:10px}
+  .g-card p{font-size:.94rem;color:#bcdde2}
+
+  .visit-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+  .visit-grid img{width:100%;height:460px;object-fit:cover;border-radius:180px var(--radius) var(--radius) var(--radius);box-shadow:var(--shadow)}
+  .visit-grid h2{font-size:clamp(1.9rem,3.4vw,2.5rem);margin:12px 0 16px}
+  .visit-grid p{color:var(--muted);margin-bottom:14px}
+  .visit-facts{background:var(--aqua-soft);border-radius:var(--radius);padding:24px 28px;margin:22px 0 28px}
+  .visit-facts div{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid #cbe6ea}
+  .visit-facts div:last-child{border-bottom:none}
+  .visit-facts span{color:var(--muted)}
+  .visit-facts b{color:var(--teal-deep);text-align:right}
+
+  footer{background:#052e36;color:#9dc3ca;padding:44px 0 96px;text-align:center;font-size:.9rem}
+  footer .logo{justify-content:center;color:#fff;margin-bottom:12px}
+  footer p{max-width:640px;margin:0 auto 8px}
+
+  .float-wa{position:fixed;right:20px;bottom:20px;z-index:60;background:#22b45e;color:#fff;font-weight:700;border-radius:999px;padding:15px 26px;box-shadow:0 14px 32px rgba(34,180,94,.45);display:flex;align-items:center;gap:9px}
+  .float-wa:hover{transform:translateY(-2px)}
+
+  @media(max-width:900px){
+    .nav-links{display:none}
+    .hero-grid,.about-grid,.visit-grid{grid-template-columns:1fr;gap:38px}
+    .hero-img img{height:420px}
+    .hero-card{left:16px}
+    .services-grid{grid-template-columns:repeat(2,1fr)}
+    .pack-grid,.g-grid{grid-template-columns:1fr}
+    .gallery-grid{grid-template-columns:repeat(2,1fr)}
+    section{padding:62px 0}
+    .menu{padding:30px 24px}
+  }
+  @media(max-width:520px){
+    .services-grid{grid-template-columns:1fr}
+    .gallery-grid img{height:190px}
+    .hero-actions .btn{flex:1;justify-content:center}
+    .float-wa{right:14px;bottom:14px;padding:13px 20px}
+  }
+</style>
+</head>
+<body>
+
+<div class="sample-banner"><strong>Sample design</strong> — preview website made for Dew Drops Ladies Salon</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="drop"></span><span>Dew Drops<small>Ladies Salon · Sharjah</small></span></a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#packages">Packages</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/971565524952" target="_blank" rel="noopener">Book on WhatsApp</a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Muweilah · Sharjah</p>
+      <h1>Fresh, glowing beauty at <em>Dew Drops</em> Ladies Salon</h1>
+      <p class="lead">Facials, hair care, nails, keratin and complete beauty packages in the heart of Muweilah — with clear package prices and easy WhatsApp booking.</p>
+      <div class="hero-actions">
+        <a class="btn btn-wa" href="https://wa.me/971565524952" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-call" href="tel:+971565524952">Call 056 552 4952</a>
+      </div>
+      <div class="pills">
+        <span class="pill">Packages from <b>AED 99</b></span>
+        <span class="pill">Complete care <b>AED 149</b></span>
+        <span class="pill">Special package <b>AED 169</b></span>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1000&q=80&auto=format&fit=crop" alt="Hair wash and care at a ladies salon">
+      <div class="hero-card">
+        <div class="big">AED 99</div>
+        <div class="small">Beauty packages available</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Our Services</p>
+      <h2>Everything you need to feel refreshed</h2>
+      <p>From a quick threading appointment to a complete care package, choose the service that suits your day.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service"><div class="icon">✿</div><h3>Facial</h3><p>Refreshing facial care for clean, glowing skin.</p></div>
+      <div class="service"><div class="icon">✂</div><h3>Haircut</h3><p>A fresh cut and finish shaped for you.</p></div>
+      <div class="service"><div class="icon">♡</div><h3>Hair Spa</h3><p>Relaxing hair spa care for soft, healthy hair.</p></div>
+      <div class="service"><div class="icon">✦</div><h3>Keratin</h3><p>Smooth, manageable hair with keratin treatment.</p></div>
+      <div class="service"><div class="icon">❀</div><h3>Manicure</h3><p>Neat nails, shaped and polished with care.</p></div>
+      <div class="service"><div class="icon">✧</div><h3>Pedicure</h3><p>Relaxing foot care for soft, tidy feet.</p></div>
+      <div class="service"><div class="icon">☼</div><h3>Waxing</h3><p>Smooth skin with gentle waxing services.</p></div>
+      <div class="service"><div class="icon">◠</div><h3>Threading</h3><p>Clean, shaped brows and threading services.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="happy">
+  <div class="wrap">
+    <span class="big">Happy Hour — services AED 29 each, 10am–3pm</span>
+    <a href="https://wa.me/971565524952" target="_blank" rel="noopener">Book your slot</a>
+  </div>
+</div>
+
+<section class="prices" id="packages">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Packages &amp; Prices</p>
+      <h2>Clear prices, no surprises</h2>
+      <p>Choose a beauty package, or ask about individual services when you book.</p>
+    </div>
+    <div class="pack-grid">
+      <div class="pack">
+        <h3>Beauty Package</h3>
+        <div class="amount"><small>AED</small> 99</div>
+        <p>A lovely refresh package for hair, skin and nails.</p>
+        <a class="btn btn-coral" href="https://wa.me/971565524952" target="_blank" rel="noopener">Book AED 99</a>
+      </div>
+      <div class="pack featured">
+        <span class="tag">Complete Care</span>
+        <h3>Complete Care Package</h3>
+        <div class="amount"><small>AED</small> 149</div>
+        <p>More time for yourself, with a fuller care package.</p>
+        <a class="btn btn-coral" href="https://wa.me/971565524952" target="_blank" rel="noopener">Book AED 149</a>
+      </div>
+      <div class="pack">
+        <h3>Special Package</h3>
+        <div class="amount"><small>AED</small> 169</div>
+        <p>Our seasonal special package — ask what is included today.</p>
+        <a class="btn btn-coral" href="https://wa.me/971565524952" target="_blank" rel="noopener">Book AED 169</a>
+      </div>
+    </div>
+    <div class="menu">
+      <h3>Price List</h3>
+      <div class="menu-row"><span class="name">Beauty Package</span><span class="dots"></span><span class="price">AED 99</span></div>
+      <div class="menu-row"><span class="name">Complete Care Package</span><span class="dots"></span><span class="price">AED 149</span></div>
+      <div class="menu-row"><span class="name">Special Package</span><span class="dots"></span><span class="price">AED 169</span></div>
+      <div class="menu-row"><span class="name">Keratin Treatment</span><span class="dots"></span><span class="price">from AED 199</span></div>
+      <div class="menu-row"><span class="name">Happy Hour Services (10am–3pm)</span><span class="dots"></span><span class="price">AED 29 each</span></div>
+      <p class="fineprint">Prices from salon offers — please confirm when booking.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about-grid">
+    <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=1000&q=80&auto=format&fit=crop" alt="Bright ladies salon interior">
+    <div>
+      <p class="eyebrow">About Dew Drops</p>
+      <h2>Your neighbourhood salon in Muweilah</h2>
+      <p>Dew Drops Ladies Salon is a neighbourhood salon in Muweilah, Sharjah, offering facial, hair, nail, waxing and threading services for ladies.</p>
+      <p>Booking is simple: message us on WhatsApp or call, choose your service or package, and we will confirm your appointment.</p>
+      <ul class="ticks">
+        <li>Beauty packages from AED 99</li>
+        <li>Happy-hour services AED 29 each, 10am–3pm</li>
+        <li>Easy booking on WhatsApp or by phone</li>
+        <li>Facial, hair, nails, keratin, waxing and threading</li>
+      </ul>
+      <a class="btn btn-wa" href="https://wa.me/971565524952" target="_blank" rel="noopener">Message us to book</a>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" style="background:#f4fbfb">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Gallery</p>
+      <h2>A look at the Dew Drops experience</h2>
+      <p>Sample gallery images showing the kind of services available at the salon.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=800&q=80&auto=format&fit=crop" alt="Hair styling at a ladies salon"><figcaption>Hair Styling</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&q=80&auto=format&fit=crop" alt="Facial skin care treatment"><figcaption>Facial Care</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=80&auto=format&fit=crop" alt="Manicure and nail polish"><figcaption>Manicure</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=800&q=80&auto=format&fit=crop" alt="Nail polish colours"><figcaption>Nail Colours</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80&auto=format&fit=crop" alt="Relaxing spa care"><figcaption>Spa Care</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=800&q=80&auto=format&fit=crop" alt="Makeup application"><figcaption>Beauty Finish</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&q=80&auto=format&fit=crop" alt="Calm spa treatment setting"><figcaption>Relax &amp; Refresh</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80&auto=format&fit=crop" alt="Beauty products and colours"><figcaption>Beauty Products</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="google">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" style="color:#ffb59f">Grow on Google</p>
+      <h2>What a website and Google profile can do for Dew Drops</h2>
+      <p>Right now Dew Drops has no website, while nearby salons in Muweilah show hundreds of Google reviews. A complete website with a strong Google profile helps ladies find and book you first.</p>
+    </div>
+    <div class="g-grid">
+      <div class="g-card"><div class="icon">⌖</div><h3>Be found in local searches</h3><p>Appear when ladies search for a ladies salon near them in Muweilah and Sharjah, with your services, packages and booking number ready to tap.</p></div>
+      <div class="g-card"><div class="icon">☎</div><h3>More calls and bookings</h3><p>Clear prices, package details and a WhatsApp button turn searches into appointments instead of sending customers to another salon.</p></div>
+      <div class="g-card"><div class="icon">♡</div><h3>Trust through reviews</h3><p>A complete Google profile with photos and customer reviews builds confidence before a first visit — the same trust nearby salons already show.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap visit-grid">
+    <div>
+      <p class="eyebrow">Visit Us</p>
+      <h2>Book your Dew Drops appointment</h2>
+      <p>We are in Muweilah, Sharjah. Message us on WhatsApp or call to book a service or package, and ask about happy-hour slots between 10am and 3pm.</p>
+      <div class="visit-facts">
+        <div><span>Salon</span><b>Dew Drops Ladies Salon</b></div>
+        <div><span>Area</span><b>Muweilah, Sharjah, UAE</b></div>
+        <div><span>WhatsApp / Phone</span><b>+971 56 552 4952</b></div>
+        <div><span>Packages</span><b>From AED 99</b></div>
+      </div>
+      <div class="hero-actions" style="margin:0">
+        <a class="btn btn-wa" href="https://wa.me/971565524952" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-call" href="tel:+971565524952">Call the salon</a>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=1000&q=80&auto=format&fit=crop" alt="Fresh beauty makeup close-up">
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo"><span class="drop"></span><span>Dew Drops Ladies Salon</span></div>
+    <p>Muweilah, Sharjah, UAE · WhatsApp / Phone +971 56 552 4952</p>
+    <p>Sample design preview. Gallery images are design samples; the final website will use the salon's own photos.</p>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/971565524952" target="_blank" rel="noopener">✆ Book on WhatsApp</a>
+
+</body>
+</html>
