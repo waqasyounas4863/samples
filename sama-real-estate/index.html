@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sama Real Estate | Homes for Rent &amp; Sale in Muwaileh, Sharjah</title>
+<meta name="description" content="Sama Real Estate, Muwaileh, Sharjah. Studios, apartments, villas and commercial spaces for rent and sale. Message us on WhatsApp for today's available homes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --emerald:#0e6e5c; --emerald2:#12a183; --sand:#f5efe3; --ink:#16241f;
+    --line:#dce5df; --muted:#5c6b64; --white:#fff; --gold:#c9a35c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:var(--white);color:var(--ink);line-height:1.65}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:'Plus Jakarta Sans',sans-serif;line-height:1.14}
+  .kicker{color:var(--emerald);text-transform:uppercase;letter-spacing:.24em;font-size:.72rem;font-weight:800}
+  .btn{display:inline-block;padding:14px 30px;border-radius:12px;font-weight:700;font-size:.95rem;transition:.2s}
+  .btn-em{background:var(--emerald);color:#fff}
+  .btn-em:hover{background:#0a5748}
+  .btn-gold{background:var(--gold);color:#fff}
+  .btn-gold:hover{background:#b18d45}
+  .btn-line{border:2px solid var(--emerald);color:var(--emerald)}
+  .btn-line:hover{background:var(--emerald);color:#fff}
+
+  .topbar{background:var(--emerald);color:#e4f3ee;text-align:center;font-size:.85rem;font-weight:600;padding:9px 16px}
+  .topbar b{color:#ffe1a8}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .logo{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.55rem;color:var(--ink)}
+  .logo span{color:var(--emerald)}
+  .logo small{display:block;font-family:'Inter',sans-serif;font-weight:700;font-size:.6rem;letter-spacing:.34em;color:var(--muted);text-transform:uppercase}
+  .nav-links{display:flex;gap:26px;font-size:.92rem;font-weight:600}
+  .nav-links a:hover{color:var(--emerald)}
+  .nav .btn{padding:10px 22px}
+  @media(max-width:760px){.nav-links{display:none}}
+
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:86vh}
+  @media(max-width:880px){.hero{grid-template-columns:1fr}}
+  .hero-text{background:var(--sand);display:flex;align-items:center;padding:72px 7vw}
+  .hero-text h1{font-size:clamp(2.5rem,5.4vw,4.2rem);font-weight:800;margin:14px 0 18px;color:var(--ink)}
+  .hero-text h1 em{font-style:normal;color:var(--emerald)}
+  .hero-text p{color:var(--muted);font-size:1.05rem;max-width:520px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  .hero-points{display:flex;gap:22px;flex-wrap:wrap;margin-top:38px}
+  .hero-points div b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:1.15rem;color:var(--emerald)}
+  .hero-points div span{font-size:.85rem;color:var(--muted)}
+  .hero-photo{position:relative;min-height:420px}
+  .hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero-badge{position:absolute;left:22px;bottom:22px;background:rgba(255,255,255,.96);border-radius:16px;padding:16px 20px;box-shadow:0 16px 36px rgba(22,36,31,.25);max-width:300px}
+  .hero-badge b{display:block;font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink)}
+  .hero-badge span{font-size:.88rem;color:var(--muted)}
+
+  section{padding:82px 0}
+  .sec-head{max-width:640px;margin-bottom:44px}
+  .sec-head h2{font-size:clamp(2rem,4.6vw,3rem);font-weight:800;margin:10px 0 12px;color:var(--ink)}
+  .sec-head p{color:var(--muted)}
+
+  .types{background:var(--sand)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 24px;transition:.2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(22,36,31,.13);border-color:var(--emerald2)}
+  .card .ic{width:52px;height:52px;border-radius:14px;background:#e2f2ec;display:flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:16px}
+  .card h3{font-size:1.3rem;margin-bottom:8px;color:var(--ink)}
+  .card p{color:var(--muted);font-size:.94rem}
+  .card .book{display:inline-block;margin-top:16px;color:var(--emerald);font-weight:700;font-size:.9rem}
+
+  .steps{background:var(--emerald);color:#dff0ea}
+  .steps .sec-head h2{color:#fff}
+  .steps .sec-head p{color:#b9ddd2}
+  .steps .kicker{color:#ffe1a8}
+  .step-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .step{border:1px solid rgba(255,255,255,.35);border-radius:18px;padding:28px 24px;background:rgba(255,255,255,.06)}
+  .step .num{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:2.2rem;color:#ffe1a8;line-height:1}
+  .step h3{color:#fff;font-size:1.35rem;margin:12px 0 8px}
+  .step p{color:#cfe8de;font-size:.94rem}
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .gallery-grid figure{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+  .gallery-grid img{width:100%;height:300px;object-fit:cover;transition:.35s}
+  .gallery-grid figure:hover img{transform:scale(1.04)}
+  .gallery-grid figcaption{padding:14px 18px;background:var(--sand);font-size:.9rem;color:var(--muted)}
+
+  .google{background:linear-gradient(135deg,#eef7f3,#fff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .google .box{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}
+  @media(max-width:820px){.google .box{grid-template-columns:1fr}}
+  .google h2{font-size:clamp(1.9rem,4.4vw,2.8rem);font-weight:800;margin:10px 0 14px;color:var(--ink)}
+  .google p{color:var(--muted)}
+  .gains{list-style:none;display:grid;gap:12px}
+  .gains li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:.95rem}
+  .gains b{color:var(--ink)}
+
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}
+  @media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
+  .info-row{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .info-row .ic{font-size:1.3rem}
+  .info-row b{display:block;color:var(--ink)}
+  .info-row span{color:var(--muted);font-size:.94rem}
+  .book-box{background:var(--ink);color:#d7e4de;border-radius:20px;padding:34px}
+  .book-box h3{color:#fff;font-size:1.7rem;margin-bottom:10px}
+  .book-box p{color:#a9bcb3;font-size:.95rem;margin-bottom:22px}
+  .book-box .btn{width:100%;text-align:center;margin-bottom:12px}
+  .book-box .btn-line{border-color:rgba(255,255,255,.45);color:#fff}
+  .book-box .btn-line:hover{background:#fff;color:var(--ink)}
+
+  footer{background:#0c1713;color:#a9bcb3;padding:36px 0;font-size:.88rem}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .foot .logo{color:#fff}
+  .demo-note{background:#070f0c;text-align:center;padding:12px 16px;font-size:.8rem;color:#6d7f76}
+
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;font-weight:700;padding:14px 22px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.3);font-size:.95rem}
+</style>
+</head>
+<body>
+
+<div class="topbar">Homes for rent &amp; sale in <b>Muwaileh, Sharjah</b> &nbsp;·&nbsp; Studio to 4BHK · Villas · Commercial &nbsp;·&nbsp; WhatsApp: 054 380 2000</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">Sama <span>Real Estate</span><small>Muwaileh · Sharjah</small></a>
+    <nav class="nav-links">
+      <a href="#types">Homes</a>
+      <a href="#steps">How It Works</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Contact</a>
+    </nav>
+    <a class="btn btn-em" href="https://wa.me/971543802000" target="_blank" rel="noopener">WhatsApp Us</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-text">
+    <div>
+      <div class="kicker">Real Estate · Muwaileh, Sharjah</div>
+      <h1>Your next home in <em>Muwaileh</em> starts here.</h1>
+      <p>Sama Real Estate helps families rent and buy across Muwaileh and Sharjah — studios to 4BHK apartments, villas and commercial spaces — with honest guidance at every step.</p>
+      <div class="hero-cta">
+        <a class="btn btn-em" href="https://wa.me/971543802000" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a class="btn btn-line" href="#types">See Home Types</a>
+      </div>
+      <div class="hero-points">
+        <div><b>Studio – 4BHK</b><span>Apartments for every family</span></div>
+        <div><b>Rent &amp; Sale</b><span>Homes and villas</span></div>
+        <div><b>Commercial</b><span>Shops and spaces</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=1200&q=80&auto=format&fit=crop" alt="Bright family apartment living room">
+    <div class="hero-badge">
+      <b>Ask for today's homes</b>
+      <span>Send your budget and bedrooms on WhatsApp — we reply with available options.</span>
+    </div>
+  </div>
+</div>
+
+<section class="types" id="types">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">What we offer</div>
+      <h2>Homes for every stage of life</h2>
+      <p>First studio, growing family, or your own villa — tell us what you need.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="ic">🛏️</div>
+        <h3>Studios &amp; 1BHK</h3>
+        <p>Smart, affordable homes for singles and couples starting out in Sharjah.</p>
+        <a class="book" href="https://wa.me/971543802000" target="_blank" rel="noopener">Ask availability →</a>
+      </div>
+      <div class="card">
+        <div class="ic">👨‍👩‍👧</div>
+        <h3>Family Apartments</h3>
+        <p>2BHK to 4BHK homes near schools, markets and main roads in Muwaileh.</p>
+        <a class="book" href="https://wa.me/971543802000" target="_blank" rel="noopener">Ask availability →</a>
+      </div>
+      <div class="card">
+        <div class="ic">🏡</div>
+        <h3>Villas</h3>
+        <p>Space, privacy and a garden of your own — villas for rent and sale.</p>
+        <a class="book" href="https://wa.me/971543802000" target="_blank" rel="noopener">Ask availability →</a>
+      </div>
+      <div class="card">
+        <div class="ic">🏪</div>
+        <h3>Commercial Spaces</h3>
+        <p>Shops and commercial units in busy Muwaileh locations for your business.</p>
+        <a class="book" href="https://wa.me/971543802000" target="_blank" rel="noopener">Ask availability →</a>
+      </div>
+      <div class="card">
+        <div class="ic">🔑</div>
+        <h3>Rent with Guidance</h3>
+        <p>Viewings, negotiation and paperwork explained clearly, step by step.</p>
+        <a class="book" href="https://wa.me/971543802000" target="_blank" rel="noopener">Start here →</a>
+      </div>
+      <div class="card">
+        <div class="ic">💬</div>
+        <h3>Free Advice</h3>
+        <p>Not sure which area or size fits your budget? Ask us on WhatsApp, no pressure.</p>
+        <a class="book" href="https://wa.me/971543802000" target="_blank" rel="noopener">Ask a question →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="steps">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">How it works</div>
+      <h2>From search to keys in three steps</h2>
+      <p>Simple, honest and fast — the way finding a home should be.</p>
+    </div>
+    <div class="step-grid">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>Tell us your needs</h3>
+        <p>Budget, bedrooms and preferred area — one WhatsApp message is enough.</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>Visit the shortlist</h3>
+        <p>We show you real, available homes that match — no wasted trips.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>Move in with confidence</h3>
+        <p>Paperwork guided clearly until the keys are in your hand.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Gallery</div>
+      <h2>Homes that feel like home</h2>
+      <p>A glimpse of the kind of spaces we help families find in Sharjah.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=900&q=80&auto=format&fit=crop" alt="Family living room with open kitchen">
+        <figcaption>Open family living</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=900&q=80&auto=format&fit=crop" alt="Dining and living space with wooden floors">
+        <figcaption>Dining and lounge spaces</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=900&q=80&auto=format&fit=crop" alt="Modern white kitchen">
+        <figcaption>Modern kitchens</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="google">
+  <div class="wrap box">
+    <div>
+      <div class="kicker">Found on Google</div>
+      <h2>When Sharjah searches “apartment for rent Muwaileh”, be the answer</h2>
+      <p>Families search Google and Google Maps before they call an agent. A complete Google profile linked to this website puts Sama Real Estate in that shortlist — with your home types, area and WhatsApp button one tap away, instead of depending only on portal listings.</p>
+    </div>
+    <ul class="gains">
+      <li><b>More enquiries</b> — WhatsApp button on every search result</li>
+      <li><b>Owners find you</b> — landlords searching for a trusted agent</li>
+      <li><b>More trust</b> — reviews collected from happy families</li>
+      <li><b>Your own name</b> — found on Google, not only on portals</li>
+    </ul>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Contact</div>
+      <h2>Let's find your Sharjah home</h2>
+    </div>
+    <div class="visit-grid">
+      <div>
+        <div class="info-row">
+          <div class="ic">📍</div>
+          <div><b>Area</b><span>Muwaileh, Sharjah, UAE</span></div>
+        </div>
+        <div class="info-row">
+          <div class="ic">📞</div>
+          <div><b>Call / WhatsApp</b><span><a href="tel:+971543802000">054 380 2000</a></span></div>
+        </div>
+        <div class="info-row">
+          <div class="ic">🏠</div>
+          <div><b>Rent &amp; Sale</b><span>Studios, apartments, villas and commercial spaces</span></div>
+        </div>
+        <div class="info-row">
+          <div class="ic">💬</div>
+          <div><b>Fastest reply</b><span>WhatsApp with your budget and bedrooms</span></div>
+        </div>
+      </div>
+      <div class="book-box">
+        <h3>Ask on WhatsApp</h3>
+        <p>Send your budget, preferred area and bedrooms — we will reply with available homes that fit.</p>
+        <a class="btn btn-gold" href="https://wa.me/971543802000" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a class="btn btn-line" href="tel:+971543802000">Call 054 380 2000</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div><span class="logo">Sama <span>Real Estate</span></span><br>Sama Real Estate · Muwaileh, Sharjah, UAE</div>
+    <div>Call / WhatsApp: <a href="tel:+971543802000">054 380 2000</a></div>
+  </div>
+</footer>
+<div class="demo-note">Sample website preview prepared for Sama Real Estate — photos are placeholders and will be replaced with the agency's own property photos.</div>
+
+<a class="wa-float" href="https://wa.me/971543802000" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+
+</body>
+</html>
