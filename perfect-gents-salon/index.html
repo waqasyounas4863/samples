@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfect Gents Salon | Barber &amp; Grooming in Sharjah</title>
+<meta name="description" content="Perfect Gents Salon, Sharjah. Haircuts, fades, beard shaping and grooming at two Sharjah locations. Walk in or book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0a1f44; --navy2:#123a7d; --sky:#2f8cff; --sky2:#6db3ff;
+    --ice:#eef5ff; --white:#ffffff; --ink:#16233c; --muted:#5b6b87; --line:#dbe7f7;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:var(--white);color:var(--ink);line-height:1.65}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.14;color:var(--navy)}
+  .kicker{color:var(--sky);text-transform:uppercase;letter-spacing:.24em;font-size:.72rem;font-weight:700}
+  .btn{display:inline-block;padding:14px 30px;border-radius:12px;font-weight:700;font-size:.95rem;transition:.2s}
+  .btn-sky{background:var(--sky);color:#fff}
+  .btn-sky:hover{background:var(--navy2)}
+  .btn-white{background:#fff;color:var(--navy)}
+  .btn-white:hover{background:var(--ice)}
+  .btn-line{border:2px solid var(--navy);color:var(--navy)}
+  .btn-line:hover{background:var(--navy);color:#fff}
+
+  .topbar{background:var(--sky);color:#fff;text-align:center;font-size:.85rem;font-weight:600;padding:9px 16px}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .logo{font-family:'Sora',sans-serif;font-weight:800;font-size:1.4rem;color:var(--navy)}
+  .logo span{color:var(--sky)}
+  .logo small{display:block;font-family:'Inter',sans-serif;font-weight:700;font-size:.6rem;letter-spacing:.32em;color:var(--muted);text-transform:uppercase}
+  .nav-links{display:flex;gap:26px;font-size:.92rem;font-weight:600}
+  .nav-links a:hover{color:var(--sky)}
+  .nav .btn{padding:10px 22px}
+  @media(max-width:760px){.nav-links{display:none}}
+
+  .hero{position:relative;min-height:86vh;display:flex;align-items:center}
+  .hero-bg{position:absolute;inset:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,31,68,.94) 0%,rgba(10,31,68,.82) 48%,rgba(18,58,125,.45) 100%)}
+  .hero-inner{position:relative;z-index:2;padding:90px 0;max-width:660px}
+  .hero .kicker{color:var(--sky2)}
+  .hero h1{color:#fff;font-size:clamp(2.7rem,6.6vw,4.6rem);margin:14px 0 18px}
+  .hero h1 em{font-style:normal;color:var(--sky2)}
+  .hero p{color:#d7e6fb;font-size:1.06rem;max-width:540px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  .hero-meta{display:flex;gap:30px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.25);font-size:.9rem;color:#bcd4f5}
+  .hero-meta b{color:#fff;display:block;font-size:1rem}
+
+  section{padding:82px 0}
+  .sec-head{max-width:640px;margin-bottom:44px}
+  .sec-head h2{font-size:clamp(2rem,4.6vw,3rem);margin:10px 0 12px}
+  .sec-head p{color:var(--muted)}
+
+  .services{background:var(--ice)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 24px;transition:.2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(10,31,68,.12);border-color:var(--sky2)}
+  .card .ic{width:52px;height:52px;border-radius:14px;background:var(--ice);display:flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:16px}
+  .card h3{font-size:1.28rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.94rem}
+  .card .book{display:inline-block;margin-top:16px;color:var(--sky);font-weight:700;font-size:.9rem}
+
+  .locations{background:var(--navy);color:#d7e6fb}
+  .locations .sec-head h2{color:#fff}
+  .locations .sec-head p{color:#a9c3ea}
+  .loc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .loc{border:1px solid rgba(109,179,255,.4);border-radius:18px;padding:32px 28px;background:rgba(255,255,255,.04)}
+  .loc .tag{display:inline-block;background:var(--sky);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:16px}
+  .loc h3{color:#fff;font-size:1.5rem;margin-bottom:10px}
+  .loc p{color:#bcd4f5;font-size:.95rem;margin-bottom:22px}
+  .loc .btn{width:100%;text-align:center}
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .gallery-grid figure{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .gallery-grid img{width:100%;height:310px;object-fit:cover;transition:.35s}
+  .gallery-grid figure:hover img{transform:scale(1.04)}
+  .gallery-grid figcaption{padding:14px 18px;background:var(--ice);font-size:.9rem;color:var(--muted)}
+
+  .google{background:linear-gradient(135deg,var(--ice),#fff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .google .box{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}
+  @media(max-width:820px){.google .box{grid-template-columns:1fr}}
+  .google h2{font-size:clamp(1.9rem,4.4vw,2.8rem);margin:10px 0 14px}
+  .google p{color:var(--muted)}
+  .gains{list-style:none;display:grid;gap:12px}
+  .gains li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:.95rem}
+  .gains b{color:var(--navy)}
+
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px}
+  @media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
+  .info-row{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .info-row .ic{font-size:1.3rem}
+  .info-row b{display:block;color:var(--navy)}
+  .info-row span{color:var(--muted);font-size:.94rem}
+  .book-box{background:var(--navy);color:#d7e6fb;border-radius:20px;padding:34px}
+  .book-box h3{color:#fff;font-size:1.7rem;margin-bottom:10px}
+  .book-box p{color:#a9c3ea;font-size:.95rem;margin-bottom:22px}
+  .book-box .btn{width:100%;text-align:center;margin-bottom:12px}
+  .book-box .btn-line{border-color:rgba(255,255,255,.45);color:#fff}
+  .book-box .btn-line:hover{background:#fff;color:var(--navy)}
+
+  footer{background:#06142e;color:#a9c3ea;padding:36px 0;font-size:.88rem}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .foot .logo{color:#fff}
+  .demo-note{background:#040d20;text-align:center;padding:12px 16px;font-size:.8rem;color:#6f87ab}
+
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;font-weight:700;padding:14px 22px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.3);font-size:.95rem}
+</style>
+</head>
+<body>
+
+<div class="topbar">Two locations in Sharjah &nbsp;·&nbsp; Walk-ins welcome &nbsp;·&nbsp; Book on WhatsApp: 055 476 6682</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">Perfect <span>Gents Salon</span><small>Sharjah · UAE</small></a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#locations">Locations</a>
+      <a href="#gallery">The Salon</a>
+      <a href="#visit">Book</a>
+    </nav>
+    <a class="btn btn-sky" href="https://wa.me/971554766682" target="_blank" rel="noopener">Book a Chair</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?w=1600&q=80&auto=format&fit=crop" alt="Barber finishing a clean fade with a trimmer">
+  </div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <div class="kicker">Barber &amp; Grooming · Sharjah</div>
+      <h1>Perfect cut.<br>Perfect fade.<br><em>Every visit.</em></h1>
+      <p>Perfect Gents Salon keeps Sharjah looking sharp from two locations — precision haircuts, clean fades, beard shaping and grooming, with friendly barbers and honest prices.</p>
+      <div class="hero-cta">
+        <a class="btn btn-sky" href="https://wa.me/971554766682" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-white" href="#locations">Our Locations</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>2 Locations</b>Across Sharjah</div>
+        <div><b>Walk-ins</b>Welcome daily</div>
+        <div><b>055 476 6682</b>Call or WhatsApp</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">What we do</div>
+      <h2>Services done right</h2>
+      <p>Tell us the look you want. We will handle the rest, down to the last detail.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="ic">✂️</div>
+        <h3>Haircut &amp; Styling</h3>
+        <p>Classic and modern cuts, styled and finished before you leave the chair.</p>
+        <a class="book" href="https://wa.me/971554766682" target="_blank" rel="noopener">Book this →</a>
+      </div>
+      <div class="card">
+        <div class="ic">🪒</div>
+        <h3>Skin Fade</h3>
+        <p>Low, mid or high fades blended smooth with sharp, clean lines.</p>
+        <a class="book" href="https://wa.me/971554766682" target="_blank" rel="noopener">Book this →</a>
+      </div>
+      <div class="card">
+        <div class="ic">🧔</div>
+        <h3>Beard Shaping &amp; Trim</h3>
+        <p>Beard sculpting and line-ups matched to your face and haircut.</p>
+        <a class="book" href="https://wa.me/971554766682" target="_blank" rel="noopener">Book this →</a>
+      </div>
+      <div class="card">
+        <div class="ic">🔥</div>
+        <h3>Hot Towel Shave</h3>
+        <p>The traditional relaxing shave with hot towels and a close finish.</p>
+        <a class="book" href="https://wa.me/971554766682" target="_blank" rel="noopener">Book this →</a>
+      </div>
+      <div class="card">
+        <div class="ic">👦</div>
+        <h3>Kids Haircut</h3>
+        <p>Patient, friendly cuts for young gentlemen of every age.</p>
+        <a class="book" href="https://wa.me/971554766682" target="_blank" rel="noopener">Book this →</a>
+      </div>
+      <div class="card">
+        <div class="ic">✨</div>
+        <h3>Full Grooming</h3>
+        <p>Haircut, beard and shave in one sitting. Walk out ready for anything.</p>
+        <a class="book" href="https://wa.me/971554766682" target="_blank" rel="noopener">Book this →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="locations" id="locations">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker" style="color:var(--sky2)">Find us</div>
+      <h2>Two chairs, one standard</h2>
+      <p>Whichever side of Sharjah you are on, a Perfect chair is close by.</p>
+    </div>
+    <div class="loc-grid">
+      <div class="loc">
+        <span class="tag">Location 1</span>
+        <h3>Mega Mall Area</h3>
+        <p>Our salon near Mega Mall, Al Majaz — easy to reach, easy to park, walk-ins welcome.</p>
+        <a class="btn btn-sky" href="https://wa.me/971554766682" target="_blank" rel="noopener">Book This Location</a>
+      </div>
+      <div class="loc">
+        <span class="tag">Location 2</span>
+        <h3>Al Qasimia</h3>
+        <p>Our Al Qasimia salon serving the neighbourhood with the same Perfect standard.</p>
+        <a class="btn btn-sky" href="https://wa.me/971554766682" target="_blank" rel="noopener">Book This Location</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Inside Perfect</div>
+      <h2>The craft, up close</h2>
+      <p>Professional tools, careful hands, and a finish you can see in the mirror.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1587909209111-5097ee578ec3?w=900&q=80&auto=format&fit=crop" alt="Barber tools and styling products on the counter">
+        <figcaption>Quality products, clean tools</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1605980776566-0486c3ac7617?w=900&q=80&auto=format&fit=crop" alt="Man with a fresh clean haircut and shaped beard">
+        <figcaption>Fresh cut, confident look</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=900&q=80&auto=format&fit=crop" alt="Barber shaping a client's beard with scissors">
+        <figcaption>Beard detailing by hand</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="google">
+  <div class="wrap box">
+    <div>
+      <div class="kicker">Found on Google</div>
+      <h2>When Sharjah searches “barber near me”, be the answer</h2>
+      <p>Most men choose a barber from Google Maps and reviews before they walk in. A complete Google profile for each location, linked to this website, puts Perfect Gents Salon in that shortlist — with services, photos, directions and a WhatsApp button one tap away.</p>
+    </div>
+    <ul class="gains">
+      <li><b>More bookings</b> — WhatsApp button on every search result</li>
+      <li><b>Both locations found</b> — each salon on Google Maps</li>
+      <li><b>More trust</b> — reviews collected from happy regulars</li>
+      <li><b>More walk-ins</b> — directions straight to your door</li>
+    </ul>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Book</div>
+      <h2>Your chair is waiting</h2>
+    </div>
+    <div class="visit-grid">
+      <div>
+        <div class="info-row">
+          <div class="ic">📍</div>
+          <div><b>Locations</b><span>Mega Mall area, Al Majaz &amp; Al Qasimia, Sharjah, UAE</span></div>
+        </div>
+        <div class="info-row">
+          <div class="ic">📞</div>
+          <div><b>Call / WhatsApp</b><span><a href="tel:+971554766682">055 476 6682</a></span></div>
+        </div>
+        <div class="info-row">
+          <div class="ic">💈</div>
+          <div><b>Walk-ins</b><span>Walk-ins welcome — booking ahead means no waiting</span></div>
+        </div>
+      </div>
+      <div class="book-box">
+        <h3>Book your chair</h3>
+        <p>Send a WhatsApp message with the service you want, your preferred location and time — we will confirm your slot.</p>
+        <a class="btn btn-sky" href="https://wa.me/971554766682" target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-line" href="tel:+971554766682">Call 055 476 6682</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div><span class="logo">Perfect <span>Gents Salon</span></span><br>Al Majaz &amp; Al Qasimia, Sharjah, UAE</div>
+    <div>Call / WhatsApp: <a href="tel:+971554766682">055 476 6682</a></div>
+  </div>
+</footer>
+<div class="demo-note">Sample website preview prepared for Perfect Gents Salon — photos are placeholders and will be replaced with the salon's own photos.</div>
+
+<a class="wa-float" href="https://wa.me/971554766682" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+
+</body>
+</html>
