@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bright Homes Real Estate | Homes for Rent &amp; Sale in Ajman</title>
+<meta name="description" content="Bright Homes Real Estate L.L.C, Ajman. Apartments and homes for rent and sale in Al Nuaimiya, Al Rawda and across Ajman. Message us on WhatsApp for today's available homes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --amber:#e8930c; --amber2:#f7b733; --ink:#1c2430; --slate:#33415c;
+    --mist:#f4f7fb; --line:#dde6f0; --muted:#5d6b7f; --white:#fff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:var(--white);color:var(--ink);line-height:1.65}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:'Manrope',sans-serif;line-height:1.13;color:var(--ink)}
+  .kicker{color:var(--amber);text-transform:uppercase;letter-spacing:.24em;font-size:.72rem;font-weight:800}
+  .btn{display:inline-block;padding:14px 30px;border-radius:12px;font-weight:700;font-size:.95rem;transition:.2s}
+  .btn-amber{background:var(--amber);color:#fff}
+  .btn-amber:hover{background:#c97a06}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:var(--slate)}
+  .btn-line{border:2px solid var(--ink);color:var(--ink)}
+  .btn-line:hover{background:var(--ink);color:#fff}
+
+  .topbar{background:var(--ink);color:#e8eef6;text-align:center;font-size:.85rem;font-weight:600;padding:9px 16px}
+  .topbar b{color:var(--amber2)}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .logo{font-family:'Manrope',sans-serif;font-weight:800;font-size:1.45rem;color:var(--ink)}
+  .logo span{color:var(--amber)}
+  .logo small{display:block;font-family:'Inter',sans-serif;font-weight:700;font-size:.6rem;letter-spacing:.32em;color:var(--muted);text-transform:uppercase}
+  .nav-links{display:flex;gap:26px;font-size:.92rem;font-weight:600}
+  .nav-links a:hover{color:var(--amber)}
+  .nav .btn{padding:10px 22px}
+  @media(max-width:760px){.nav-links{display:none}}
+
+  .hero{position:relative;min-height:84vh;display:flex;align-items:center}
+  .hero-bg{position:absolute;inset:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(20,28,40,.88) 0%,rgba(20,28,40,.72) 50%,rgba(20,28,40,.30) 100%)}
+  .hero-inner{position:relative;z-index:2;padding:88px 0;max-width:680px}
+  .hero .kicker{color:var(--amber2)}
+  .hero h1{color:#fff;font-size:clamp(2.6rem,6.4vw,4.5rem);font-weight:800;margin:14px 0 18px}
+  .hero h1 em{font-style:normal;color:var(--amber2)}
+  .hero p{color:#dbe4f0;font-size:1.06rem;max-width:550px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  .hero-search{display:flex;gap:10px;flex-wrap:wrap;margin-top:36px;background:rgba(255,255,255,.96);border-radius:16px;padding:12px;max-width:640px}
+  .hero-search span{flex:1;min-width:150px;background:var(--mist);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:.9rem;color:var(--muted);font-weight:600}
+  .hero-search a{background:var(--amber);color:#fff;font-weight:700;border-radius:10px;padding:12px 24px;font-size:.92rem}
+
+  section{padding:82px 0}
+  .sec-head{max-width:640px;margin-bottom:44px}
+  .sec-head h2{font-size:clamp(2rem,4.6vw,3rem);font-weight:800;margin:10px 0 12px}
+  .sec-head p{color:var(--muted)}
+
+  .services{background:var(--mist)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 24px;transition:.2s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(28,36,48,.13);border-color:var(--amber2)}
+  .card .ic{width:52px;height:52px;border-radius:14px;background:#fdf1dd;display:flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:16px}
+  .card h3{font-size:1.28rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.94rem}
+  .card .book{display:inline-block;margin-top:16px;color:var(--amber);font-weight:700;font-size:.9rem}
+
+  .areas{background:var(--ink);color:#dbe4f0}
+  .areas .sec-head h2{color:#fff}
+  .areas .sec-head p{color:#a9b8cc}
+  .area-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+  .area{border:1px solid rgba(247,183,51,.45);border-radius:18px;padding:30px 26px;background:rgba(255,255,255,.04)}
+  .area .tag{display:inline-block;background:var(--amber);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:16px}
+  .area h3{color:#fff;font-size:1.45rem;margin-bottom:10px}
+  .area p{color:#b9c7da;font-size:.95rem;margin-bottom:22px}
+  .area .btn{width:100%;text-align:center}
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .gallery-grid figure{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .gallery-grid img{width:100%;height:300px;object-fit:cover;transition:.35s}
+  .gallery-grid figure:hover img{transform:scale(1.04)}
+  .gallery-grid figcaption{padding:14px 18px;background:var(--mist);font-size:.9rem;color:var(--muted)}
+
+  .google{background:linear-gradient(135deg,#fdf6e9,#fff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .google .box{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}
+  @media(max-width:820px){.google .box{grid-template-columns:1fr}}
+  .google h2{font-size:clamp(1.9rem,4.4vw,2.8rem);font-weight:800;margin:10px 0 14px}
+  .google p{color:var(--muted)}
+  .gains{list-style:none;display:grid;gap:12px}
+  .gains li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:.95rem}
+  .gains b{color:var(--ink)}
+
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px}
+  @media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
+  .info-row{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .info-row .ic{font-size:1.3rem}
+  .info-row b{display:block}
+  .info-row span{color:var(--muted);font-size:.94rem}
+  .book-box{background:var(--ink);color:#dbe4f0;border-radius:20px;padding:34px}
+  .book-box h3{color:#fff;font-size:1.7rem;margin-bottom:10px}
+  .book-box p{color:#a9b8cc;font-size:.95rem;margin-bottom:22px}
+  .book-box .btn{width:100%;text-align:center;margin-bottom:12px}
+  .book-box .btn-line{border-color:rgba(255,255,255,.45);color:#fff}
+  .book-box .btn-line:hover{background:#fff;color:var(--ink)}
+
+  footer{background:#10161f;color:#a9b8cc;padding:36px 0;font-size:.88rem}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .foot .logo{color:#fff}
+  .demo-note{background:#0a0f16;text-align:center;padding:12px 16px;font-size:.8rem;color:#71839a}
+
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;font-weight:700;padding:14px 22px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.3);font-size:.95rem}
+</style>
+</head>
+<body>
+
+<div class="topbar">Homes for rent &amp; sale in <b>Ajman</b> &nbsp;·&nbsp; Al Nuaimiya · Al Rawda · City Towers &nbsp;·&nbsp; WhatsApp: 052 586 8370</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">Bright <span>Homes</span><small>Real Estate · Ajman</small></a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+      <a href="#gallery">Homes</a>
+      <a href="#visit">Contact</a>
+    </nav>
+    <a class="btn btn-amber" href="https://wa.me/971525868370" target="_blank" rel="noopener">WhatsApp Us</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1600&q=80&auto=format&fit=crop" alt="Bright modern apartment living room">
+  </div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <div class="kicker">Real Estate · Ajman, UAE</div>
+      <h1>Find a home<br>that feels <em>bright.</em></h1>
+      <p>Bright Homes Real Estate helps families rent and buy across Ajman — from Al Nuaimiya and Al Rawda to City Towers — with honest advice and homes that match your budget.</p>
+      <div class="hero-cta">
+        <a class="btn btn-amber" href="https://wa.me/971525868370" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a class="btn btn-dark" href="#areas">Areas We Cover</a>
+      </div>
+      <div class="hero-search">
+        <span>🏠 Rent or Buy</span>
+        <span>📍 Ajman areas</span>
+        <span>🛏️ Studio – 3BHK</span>
+        <a href="https://wa.me/971525868370" target="_blank" rel="noopener">Ask Availability</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">What we do</div>
+      <h2>One team for rent, sale and care</h2>
+      <p>Tell us your budget and area. We will shortlist real, available homes for you.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="ic">🔑</div>
+        <h3>Homes for Rent</h3>
+        <p>Studios to family apartments across Ajman, matched to your budget and move-in date.</p>
+        <a class="book" href="https://wa.me/971525868370" target="_blank" rel="noopener">Ask what's available →</a>
+      </div>
+      <div class="card">
+        <div class="ic">🏡</div>
+        <h3>Homes for Sale</h3>
+        <p>Invest in Ajman with guidance on areas, buildings and fair prices before you decide.</p>
+        <a class="book" href="https://wa.me/971525868370" target="_blank" rel="noopener">Talk to us →</a>
+      </div>
+      <div class="card">
+        <div class="ic">🧾</div>
+        <h3>Leasing Support</h3>
+        <p>Viewings, negotiation and paperwork explained clearly, step by step.</p>
+        <a class="book" href="https://wa.me/971525868370" target="_blank" rel="noopener">Start here →</a>
+      </div>
+      <div class="card">
+        <div class="ic">🏢</div>
+        <h3>Building Management</h3>
+        <p>Owners: we help fill vacancies and look after your building and tenants.</p>
+        <a class="book" href="https://wa.me/971525868370" target="_blank" rel="noopener">List with us →</a>
+      </div>
+      <div class="card">
+        <div class="ic">👨‍👩‍👧</div>
+        <h3>Family Homes</h3>
+        <p>Spacious 2BHK and 3BHK homes near schools, markets and main roads.</p>
+        <a class="book" href="https://wa.me/971525868370" target="_blank" rel="noopener">See options →</a>
+      </div>
+      <div class="card">
+        <div class="ic">💬</div>
+        <h3>Free Advice</h3>
+        <p>Not sure which area fits your family or budget? Ask us on WhatsApp, no pressure.</p>
+        <a class="book" href="https://wa.me/971525868370" target="_blank" rel="noopener">Ask a question →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker" style="color:var(--amber2)">Areas we cover</div>
+      <h2>Ajman, area by area</h2>
+      <p>We work where we know the buildings, the rents and the streets.</p>
+    </div>
+    <div class="area-grid">
+      <div class="area">
+        <span class="tag">Popular</span>
+        <h3>Al Nuaimiya</h3>
+        <p>Busy, well-connected and full of family buildings — a favourite for renters in Ajman.</p>
+        <a class="btn btn-amber" href="https://wa.me/971525868370" target="_blank" rel="noopener">Homes in Al Nuaimiya</a>
+      </div>
+      <div class="area">
+        <span class="tag">Family</span>
+        <h3>Al Rawda</h3>
+        <p>Quieter streets and spacious homes, loved by families who want room to breathe.</p>
+        <a class="btn btn-amber" href="https://wa.me/971525868370" target="_blank" rel="noopener">Homes in Al Rawda</a>
+      </div>
+      <div class="area">
+        <span class="tag">Towers</span>
+        <h3>City Towers &amp; More</h3>
+        <p>Tower living with amenities, plus homes across Ajman's other neighbourhoods.</p>
+        <a class="btn btn-amber" href="https://wa.me/971525868370" target="_blank" rel="noopener">Ask Availability</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">The homes</div>
+      <h2>Bright spaces, honest homes</h2>
+      <p>A glimpse of the kind of homes we help families find in Ajman.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=900&q=80&auto=format&fit=crop" alt="Sunny apartment living and dining space">
+        <figcaption>Sunny living spaces</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=900&q=80&auto=format&fit=crop" alt="Cosy family living room with sofa and TV">
+        <figcaption>Family living rooms</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=900&q=80&auto=format&fit=crop" alt="Warm apartment interior with plants and sofa">
+        <figcaption>Homes that feel like home</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="google">
+  <div class="wrap box">
+    <div>
+      <div class="kicker">Found on Google</div>
+      <h2>When Ajman searches “apartment for rent”, be the answer</h2>
+      <p>Families search Google and Google Maps before they call an agent. A complete Google profile linked to this website puts Bright Homes in that shortlist — with your areas, services, photos and WhatsApp button one tap away, instead of depending only on portal listings.</p>
+    </div>
+    <ul class="gains">
+      <li><b>More enquiries</b> — WhatsApp button on every search result</li>
+      <li><b>Owners find you</b> — landlords searching for management help</li>
+      <li><b>More trust</b> — reviews collected from happy families</li>
+      <li><b>Your own name</b> — found on Google, not only on portals</li>
+    </ul>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Contact</div>
+      <h2>Let's find your bright home</h2>
+    </div>
+    <div class="visit-grid">
+      <div>
+        <div class="info-row">
+          <div class="ic">📍</div>
+          <div><b>Areas</b><span>Al Nuaimiya, Al Rawda, City Towers &amp; across Ajman, UAE</span></div>
+        </div>
+        <div class="info-row">
+          <div class="ic">📞</div>
+          <div><b>Call / WhatsApp</b><span><a href="tel:+971525868370">052 586 8370</a></span></div>
+        </div>
+        <div class="info-row">
+          <div class="ic">📸</div>
+          <div><b>Instagram</b><span><a href="https://www.instagram.com/brighthomes.ae" target="_blank" rel="noopener">@brighthomes.ae</a></span></div>
+        </div>
+        <div class="info-row">
+          <div class="ic">🏠</div>
+          <div><b>Rent &amp; Sale</b><span>Studios, apartments and family homes — ask for today's availability</span></div>
+        </div>
+      </div>
+      <div class="book-box">
+        <h3>Ask on WhatsApp</h3>
+        <p>Send your budget, preferred area and bedrooms — we will reply with available homes that fit.</p>
+        <a class="btn btn-amber" href="https://wa.me/971525868370" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a class="btn btn-line" href="tel:+971525868370">Call 052 586 8370</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div><span class="logo">Bright <span>Homes</span></span><br>Bright Homes Real Estate L.L.C · Ajman, UAE</div>
+    <div>Call / WhatsApp: <a href="tel:+971525868370">052 586 8370</a><br>Instagram: <a href="https://www.instagram.com/brighthomes.ae" target="_blank" rel="noopener">@brighthomes.ae</a></div>
+  </div>
+</footer>
+<div class="demo-note">Sample website preview prepared for Bright Homes Real Estate — photos are placeholders and will be replaced with the agency's own property photos.</div>
+
+<a class="wa-float" href="https://wa.me/971525868370" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+
+</body>
+</html>
