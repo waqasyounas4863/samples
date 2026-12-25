@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EVECREST Vacation Homes | Luxury Holiday Homes in Dubai</title>
+<meta name="description" content="EVECREST Vacation Homes LLC, Dubai. Luxury holiday homes in Dubai Marina, JBR, JVC and Downtown. Book direct on WhatsApp for your Dubai stay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#0d1526; --night2:#14203a; --gold:#c9a35c; --gold2:#e3c98f;
+    --ivory:#f7f3ea; --line:#e5ddc9; --muted:#5c6472; --ink:#1a2233; --white:#fff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Jost',sans-serif;background:var(--ivory);color:var(--ink);line-height:1.65}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.12}
+  .kicker{color:var(--gold);text-transform:uppercase;letter-spacing:.3em;font-size:.72rem;font-weight:600}
+  .btn{display:inline-block;padding:15px 34px;border-radius:999px;font-weight:600;letter-spacing:.06em;font-size:.92rem;transition:.2s;text-transform:uppercase}
+  .btn-gold{background:var(--gold);color:#fff}
+  .btn-gold:hover{background:#b18d45}
+  .btn-ghost{border:1px solid rgba(255,255,255,.6);color:#fff}
+  .btn-ghost:hover{background:#fff;color:var(--night)}
+  .btn-night{background:var(--night);color:#fff}
+  .btn-night:hover{background:var(--night2)}
+
+  .topbar{background:var(--night);color:#d9d2bd;text-align:center;font-size:.84rem;letter-spacing:.08em;padding:9px 16px}
+  .topbar b{color:var(--gold2)}
+  header{position:sticky;top:0;z-index:50;background:rgba(13,21,38,.97);border-bottom:1px solid rgba(201,163,92,.4)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+  .logo{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.8rem;letter-spacing:.14em;color:#fff}
+  .logo span{color:var(--gold2)}
+  .logo small{display:block;font-family:'Jost',sans-serif;font-weight:500;font-size:.58rem;letter-spacing:.44em;color:#aeb8c9;text-transform:uppercase}
+  .nav-links{display:flex;gap:28px;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;color:#e6e1d2}
+  .nav-links a:hover{color:var(--gold2)}
+  .nav .btn{padding:11px 24px}
+  @media(max-width:780px){.nav-links{display:none}}
+
+  .hero{position:relative;min-height:92vh;display:flex;align-items:center;text-align:center}
+  .hero-bg{position:absolute;inset:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,21,38,.72) 0%,rgba(13,21,38,.55) 45%,rgba(13,21,38,.88) 100%)}
+  .hero-inner{position:relative;z-index:2;padding:96px 20px;max-width:820px;margin:0 auto}
+  .hero .kicker{color:var(--gold2)}
+  .hero h1{color:#fff;font-size:clamp(3rem,8vw,5.6rem);font-weight:700;margin:18px 0 20px}
+  .hero h1 em{font-style:italic;color:var(--gold2)}
+  .hero p{color:#e3ddca;font-size:1.1rem;max-width:620px;margin:0 auto}
+  .hero-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+  .hero-areas{margin-top:44px;color:#cfd7e6;letter-spacing:.24em;text-transform:uppercase;font-size:.78rem}
+  .hero-areas b{color:var(--gold2);font-weight:600}
+
+  section{padding:88px 0}
+  .sec-head{max-width:680px;margin:0 auto 48px;text-align:center}
+  .sec-head h2{font-size:clamp(2.3rem,5vw,3.4rem);font-weight:700;margin:12px 0 12px;color:var(--night)}
+  .sec-head p{color:var(--muted)}
+  .rule{width:64px;height:2px;background:var(--gold);margin:0 auto}
+
+  .stays-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+  .stay{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}
+  .stay:hover{transform:translateY(-5px);box-shadow:0 24px 44px rgba(13,21,38,.16)}
+  .stay img{width:100%;height:220px;object-fit:cover}
+  .stay-body{padding:24px}
+  .stay .loc{color:var(--gold);text-transform:uppercase;letter-spacing:.22em;font-size:.7rem;font-weight:600}
+  .stay h3{font-size:1.6rem;color:var(--night);margin:6px 0 8px}
+  .stay p{color:var(--muted);font-size:.94rem}
+  .stay .book{display:inline-block;margin-top:16px;color:var(--gold);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.82rem}
+
+  .why{background:var(--night);color:#d9d2bd}
+  .why .sec-head h2{color:#fff}
+  .why .sec-head p{color:#aeb8c9}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .why-card{border:1px solid rgba(201,163,92,.45);border-radius:20px;padding:30px 26px;background:rgba(255,255,255,.03)}
+  .why-card .ic{font-size:1.7rem;margin-bottom:14px}
+  .why-card h3{color:#fff;font-size:1.5rem;margin-bottom:8px}
+  .why-card p{color:#b9c2d4;font-size:.94rem}
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+  .gallery-grid figure{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+  .gallery-grid img{width:100%;height:320px;object-fit:cover;transition:.35s}
+  .gallery-grid figure:hover img{transform:scale(1.04)}
+  .gallery-grid figcaption{padding:14px 18px;background:#fff;font-size:.92rem;color:var(--muted)}
+
+  .direct{background:linear-gradient(135deg,#fdf8ec,#fff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .direct .box{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+  @media(max-width:820px){.direct .box{grid-template-columns:1fr}}
+  .direct h2{font-size:clamp(2.1rem,4.6vw,3rem);font-weight:700;margin:12px 0 14px;color:var(--night)}
+  .direct p{color:var(--muted)}
+  .gains{list-style:none;display:grid;gap:12px}
+  .gains li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:.96rem}
+  .gains b{color:var(--night)}
+
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+  @media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
+  .info-row{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .info-row .ic{font-size:1.3rem}
+  .info-row b{display:block;color:var(--night)}
+  .info-row span{color:var(--muted);font-size:.95rem}
+  .book-box{background:var(--night);color:#d9d2bd;border-radius:22px;padding:36px}
+  .book-box h3{color:#fff;font-size:1.9rem;margin-bottom:10px}
+  .book-box p{color:#aeb8c9;font-size:.96rem;margin-bottom:24px}
+  .book-box .btn{width:100%;text-align:center;margin-bottom:12px}
+  .book-box .btn-ghost{border-color:rgba(255,255,255,.45)}
+
+  footer{background:#080e1a;color:#aeb8c9;padding:38px 0;font-size:.9rem}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .foot .logo{color:#fff}
+  .demo-note{background:#05080f;text-align:center;padding:12px 16px;font-size:.8rem;color:#66738a}
+
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;font-weight:600;padding:14px 24px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.3);font-size:.95rem}
+</style>
+</head>
+<body>
+
+<div class="topbar">Luxury holiday homes in <b>Dubai</b> &nbsp;·&nbsp; Marina · JBR · JVC · Downtown &nbsp;·&nbsp; Book direct: +971 58 563 0441</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">EVE<span>CREST</span><small>Vacation Homes · Dubai</small></a>
+    <nav class="nav-links">
+      <a href="#stays">Stays</a>
+      <a href="#why">Why Us</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#book">Book</a>
+    </nav>
+    <a class="btn btn-gold" href="https://wa.me/971585630441" target="_blank" rel="noopener">Book Direct</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1600&q=80&auto=format&fit=crop" alt="Dubai skyline at sunset with Burj Khalifa">
+  </div>
+  <div class="hero-inner">
+    <div class="kicker">EVECREST Vacation Homes · Dubai</div>
+    <h1>Sleep above<br>the <em>city lights.</em></h1>
+    <p>Luxury holiday homes across Dubai — Marina, JBR, JVC and Downtown — hosted with care, so your stay feels like home, only brighter.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="https://wa.me/971585630441" target="_blank" rel="noopener">Book on WhatsApp</a>
+      <a class="btn btn-ghost" href="#stays">Explore Stays</a>
+    </div>
+    <div class="hero-areas"><b>Marina</b> &nbsp;·&nbsp; <b>JBR</b> &nbsp;·&nbsp; <b>JVC</b> &nbsp;·&nbsp; <b>Downtown</b></div>
+  </div>
+</div>
+
+<section id="stays">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Our stays</div>
+      <h2>Homes in Dubai's brightest corners</h2>
+      <div class="rule"></div>
+      <p style="margin-top:14px">From beachfront mornings to skyline nights — tell us your dates and group size, and we will match you to the right home.</p>
+    </div>
+    <div class="stays-grid">
+      <div class="stay">
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=900&q=80&auto=format&fit=crop" alt="Elegant apartment bedroom with lounge sofa">
+        <div class="stay-body">
+          <div class="loc">Dubai Marina</div>
+          <h3>Marina Residences</h3>
+          <p>2BR and 3BR homes by the water — promenade walks, cafes and yacht views on your doorstep.</p>
+          <a class="book" href="https://wa.me/971585630441" target="_blank" rel="noopener">Check dates →</a>
+        </div>
+      </div>
+      <div class="stay">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900&q=80&auto=format&fit=crop" alt="Sunlit bedroom with balcony doors">
+        <div class="stay-body">
+          <div class="loc">JBR</div>
+          <h3>Beachfront Living</h3>
+          <p>Spacious family homes steps from The Walk and the beach — made for slow, sunny days.</p>
+          <a class="book" href="https://wa.me/971585630441" target="_blank" rel="noopener">Check dates →</a>
+        </div>
+      </div>
+      <div class="stay">
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900&q=80&auto=format&fit=crop" alt="Calm villa bedroom with garden view">
+        <div class="stay-body">
+          <div class="loc">JVC</div>
+          <h3>Villa Calm</h3>
+          <p>A peaceful villa escape in Jumeirah Village Circle — space for the whole family to unwind.</p>
+          <a class="book" href="https://wa.me/971585630441" target="_blank" rel="noopener">Check dates →</a>
+        </div>
+      </div>
+      <div class="stay">
+        <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=900&q=80&auto=format&fit=crop" alt="Dubai coastline and Burj Al Arab from above">
+        <div class="stay-body">
+          <div class="loc">Downtown</div>
+          <h3>City Centre Stays</h3>
+          <p>Downtown homes near Dubai Mall and the fountains — the city at its most alive.</p>
+          <a class="book" href="https://wa.me/971585630441" target="_blank" rel="noopener">Check dates →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Why EVECREST</div>
+      <h2>Hosted like family</h2>
+      <p>Real homes, real hosts, and help whenever you need it during your stay.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="ic">✨</div>
+        <h3>Hotel-Clean Homes</h3>
+        <p>Every home is professionally cleaned and prepared before you arrive.</p>
+      </div>
+      <div class="why-card">
+        <div class="ic">💬</div>
+        <h3>WhatsApp Support</h3>
+        <p>Message us any time during your stay — check-in, tips, or anything you need.</p>
+      </div>
+      <div class="why-card">
+        <div class="ic">👨‍👩‍👧‍👦</div>
+        <h3>Space for Everyone</h3>
+        <p>From couples to big families, homes sized for real life, not just a bed.</p>
+      </div>
+      <div class="why-card">
+        <div class="ic">📍</div>
+        <h3>Prime Locations</h3>
+        <p>Marina, JBR, JVC and Downtown — Dubai's most loved neighbourhoods.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Gallery</div>
+      <h2>Mornings like these</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="gallery-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=900&q=80&auto=format&fit=crop" alt="Elegant bedroom suite with sofa">
+        <figcaption>Elegant suites</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900&q=80&auto=format&fit=crop" alt="Bedroom with sunlight through balcony doors">
+        <figcaption>Sunlit bedrooms</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900&q=80&auto=format&fit=crop" alt="Peaceful villa bedroom">
+        <figcaption>Peaceful villa rooms</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="direct">
+  <div class="wrap box">
+    <div>
+      <div class="kicker">Book direct</div>
+      <h2>Found on Google, booked direct</h2>
+      <p>Guests search Google for “holiday home Dubai Marina” before they book. A complete Google profile linked to this website puts EVECREST in that shortlist — and direct WhatsApp bookings mean no platform commission on your stay.</p>
+    </div>
+    <ul class="gains">
+      <li><b>Direct bookings</b> — guests message you, no middleman fees</li>
+      <li><b>More trust</b> — reviews collected from happy guests</li>
+      <li><b>Your own brand</b> — found on Google, not only on platforms</li>
+      <li><b>Repeat guests</b> — families who return book with you again</li>
+    </ul>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Book your stay</div>
+      <h2>Your Dubai home is waiting</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="visit-grid">
+      <div>
+        <div class="info-row">
+          <div class="ic">📍</div>
+          <div><b>Areas</b><span>Dubai Marina, JBR, JVC and Downtown, Dubai, UAE</span></div>
+        </div>
+        <div class="info-row">
+          <div class="ic">📞</div>
+          <div><b>Call / WhatsApp</b><span><a href="tel:+971585630441">+971 58 563 0441</a></span></div>
+        </div>
+        <div class="info-row">
+          <div class="ic">📸</div>
+          <div><b>Instagram</b><span><a href="https://www.instagram.com/airbnbindubaii" target="_blank" rel="noopener">@airbnbindubaii</a></span></div>
+        </div>
+        <div class="info-row">
+          <div class="ic">🏠</div>
+          <div><b>Homes</b><span>2BR–5BR apartments and villa stays — ask for your dates</span></div>
+        </div>
+      </div>
+      <div class="book-box">
+        <h3>Book on WhatsApp</h3>
+        <p>Send your dates, area and number of guests — we will reply with available homes and best direct rates.</p>
+        <a class="btn btn-gold" href="https://wa.me/971585630441" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+971585630441">Call +971 58 563 0441</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div><span class="logo">EVE<span>CREST</span></span><br>EVECREST Vacation Homes LLC · Dubai, UAE</div>
+    <div>Call / WhatsApp: <a href="tel:+971585630441">+971 58 563 0441</a><br>Instagram: <a href="https://www.instagram.com/airbnbindubaii" target="_blank" rel="noopener">@airbnbindubaii</a></div>
+  </div>
+</footer>
+<div class="demo-note">Sample website preview prepared for EVECREST Vacation Homes — photos are placeholders and will be replaced with the company's own property photos.</div>
+
+<a class="wa-float" href="https://wa.me/971585630441" target="_blank" rel="noopener">💬 Book Direct</a>
+
+</body>
+</html>
